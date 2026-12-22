@@ -165,7 +165,7 @@ class _WarehouseTab extends ConsumerWidget {
             (_, i) {
               final p = items[i], r = game.stock(store.id, p.id);
               return SketchPanel(
-                color: const Color(0xFFF6E6CB),
+                color: Hue.sand,
                 padding: const EdgeInsets.all(8),
                 child: Row(
                   children: [
@@ -178,7 +178,7 @@ class _WarehouseTab extends ConsumerWidget {
                         children: [
                           Text(tr(p.name), style: Txt.caption, maxLines: 1, overflow: TextOverflow.ellipsis),
                           SketchProgressBar(value: r.warehouse / cap, label: '${r.warehouse}/$cap', color: Hue.peach),
-                          Text(tr('Coming: {a}   Sold: {b}', {'a': r.incoming, 'b': r.sold}), style: Txt.caption.copyWith(fontSize: 14, color: Hue.soft)),
+                          Text(tr('Coming: {a}   Sold: {b}', {'a': r.incoming, 'b': r.sold}), style: Txt.caption.copyWith(fontSize: 14, color: context.tone(Hue.soft))),
                         ],
                       ),
                     ),
@@ -377,7 +377,7 @@ class _DepartmentsTab extends ConsumerWidget {
         final d = store.departments[i], open = d.productIds.where((p) => c.product(p).level <= level).length, locked = open == 0;
         final next = d.productIds.map(c.product).where((p) => p.level > level).fold<int?>(null, (a, p) => a == null || p.level < a ? p.level : a);
         return SketchPanel(
-          color: locked ? const Color(0xFFEFE6D6) : Hue.card,
+          color: locked ? Hue.locked : Hue.card,
           padding: const EdgeInsets.all(8),
           child: Column(
             children: [

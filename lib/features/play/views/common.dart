@@ -77,7 +77,7 @@ class ChoiceTray extends StatelessWidget {
   Widget build(BuildContext context) => Wobble(
     trigger: play.wrongTick,
     child: SketchPanel(
-      color: const Color(0xFFF0D3A6),
+      color: Hue.tray,
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       child: SizedBox(
         height: size + 14,

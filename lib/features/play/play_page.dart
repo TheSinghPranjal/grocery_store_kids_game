@@ -95,7 +95,7 @@ class _PlayPageState extends ConsumerState<PlayPage> {
           canPop: false,
           onPopInvokedWithResult: (did, _) => did ? null : (ready ? _pause() : _leave()),
           child: Material(
-            color: Hue.paper,
+            color: context.tone(Hue.paper),
             child: Stack(
               fit: StackFit.expand,
               children: [
@@ -181,9 +181,9 @@ class _Background extends StatelessWidget {
   final PlayController play;
   @override
   Widget build(BuildContext context) => switch (play.session) {
-    CheckoutSession() => Pic(Art.background('shared', 'shared_checkout'), fit: BoxFit.cover),
-    SortSession(hasBox: true) => Pic(Art.background('warehouse', 'warehouse'), fit: BoxFit.cover),
-    WeighSession() || PackSession() || CakeSession() || FoldSession() => Pic(Art.background('shared', 'shared_workshop'), fit: BoxFit.cover),
+    CheckoutSession() => Scenery(child: Pic(Art.background('shared', 'shared_checkout'), fit: BoxFit.cover)),
+    SortSession(hasBox: true) => Scenery(child: Pic(Art.background('warehouse', 'warehouse'), fit: BoxFit.cover)),
+    WeighSession() || PackSession() || CakeSession() || FoldSession() => Scenery(child: Pic(Art.background('shared', 'shared_workshop'), fit: BoxFit.cover)),
     _ => StoreBackdrop(storeId: play.step.storeId, showSign: false, showItems: play.session is CleanSession),
   };
 }

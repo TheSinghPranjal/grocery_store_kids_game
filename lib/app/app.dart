@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../game_engine/engine.dart';
 import '../shared/theme/tokens.dart';
 import '../shared/widgets/scaffold.dart';
 import 'app_config.dart';
@@ -44,10 +45,16 @@ class _RetailWorldAppState extends ConsumerState<RetailWorldApp> with WidgetsBin
   Widget build(BuildContext context) => MaterialApp.router(
     title: AppConfig.name,
     debugShowCheckedModeBanner: false,
-    theme: buildTheme(),
+    theme: lightTheme,
+    darkTheme: darkTheme,
+    themeMode: switch (ref.watch(settingsProvider.select((s) => s.appearance))) {
+      Appearance.system => ThemeMode.system,
+      Appearance.light => ThemeMode.light,
+      Appearance.dark => ThemeMode.dark,
+    },
     routerConfig: ref.watch(routerProvider),
-    builder: (_, child) => ColoredBox(
-      color: Hue.paper,
+    builder: (context, child) => ColoredBox(
+      color: context.tone(Hue.paper),
       child: DesignScaler(child: child!),
     ),
   );

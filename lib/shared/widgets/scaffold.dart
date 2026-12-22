@@ -54,7 +54,7 @@ class SketchScaffold extends ConsumerWidget {
     canPop: false,
     onPopInvokedWithResult: (did, _) => did ? null : (onBack ?? () => context.go(backTo))(),
     child: Material(
-      color: Hue.paper,
+      color: context.tone(Hue.paper),
       child: Stack(
         fit: StackFit.expand,
         children: [
@@ -81,8 +81,13 @@ class PaperBackground extends StatelessWidget {
   @override
   Widget build(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(
-      color: Hue.paper,
-      image: DecorationImage(image: AssetImage(Art.ui('paper_texture')), repeat: ImageRepeat.repeat, scale: 2),
+      color: context.tone(Hue.paper),
+      image: DecorationImage(
+        image: AssetImage(Art.ui('paper_texture')),
+        repeat: ImageRepeat.repeat,
+        scale: 2,
+        colorFilter: context.isNight ? ColorFilter.mode(context.tone(Hue.paper), BlendMode.multiply) : null,
+      ),
     ),
   );
 }
@@ -136,7 +141,7 @@ Future<T?> showSketchDialog<T>(BuildContext context, {required String title, req
     showDialog<T>(
       context: context,
       barrierDismissible: dismissible,
-      barrierColor: Hue.ink.withValues(alpha: .45),
+      barrierColor: context.isNight ? const Color(0xA6000000) : Hue.ink.withValues(alpha: .45),
       useRootNavigator: true,
       builder: (context) => Center(
         child: Material(

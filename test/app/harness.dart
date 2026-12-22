@@ -32,6 +32,9 @@ class MemorySave implements SaveRepository {
   }
 }
 
+/// `--dart-define=MODE=dark` runs any test or screen tour in dark mode.
+const _mode = String.fromEnvironment('MODE');
+
 const phone = Size(844, 390);
 const sizes = [Size(667, 375), phone, Size(932, 430), Size(1024, 768), Size(1280, 800)];
 
@@ -59,6 +62,10 @@ class AppRun {
     tester.view.devicePixelRatio = 1;
     tester.view.physicalSize = size;
     addTearDown(tester.view.reset);
+    if (_mode == 'dark') {
+      tester.platformDispatcher.platformBrightnessTestValue = Brightness.dark;
+      addTearDown(tester.platformDispatcher.clearPlatformBrightnessTestValue);
+    }
     final content = (await tester.runAsync(realContent))!;
     await tester.runAsync(() async {
       final loader = FontLoader('PatrickHand')..addFont(Future.value(ByteData.sublistView(File('assets/fonts/PatrickHand-Regular.ttf').readAsBytesSync())));

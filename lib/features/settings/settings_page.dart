@@ -47,6 +47,27 @@ class SettingsPage extends ConsumerWidget {
                 padding: const EdgeInsets.all(4),
                 children: switch (tab) {
                   'comfort' => [
+                    _Row(
+                      icon: 'decor',
+                      title: tr('Colours'),
+                      text: tr('Light, dark, or like this device.'),
+                      trailing: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          for (final (mode, label) in [(Appearance.light, tr('Light')), (Appearance.dark, tr('Dark')), (Appearance.system, tr('Device'))])
+                            Padding(
+                              padding: const EdgeInsets.only(left: 8),
+                              child: SketchCard(
+                                selected: s.appearance == mode,
+                                label: label,
+                                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 15),
+                                onTap: () => g.updateSettings(s.copyWith(appearance: mode)),
+                                child: Text(label, style: Txt.heading),
+                              ),
+                            ),
+                        ],
+                      ),
+                    ),
                     _Switch(
                       icon: 'smile',
                       title: tr('Calm movement'),
@@ -135,7 +156,7 @@ class SettingsPage extends ConsumerWidget {
                             divisions: 10,
                             semanticFormatterCallback: (v) => '${(v * 100).round()}%',
                             activeColor: Hue.green,
-                            inactiveColor: const Color(0xFFEBDDC3),
+                            inactiveColor: context.isNight ? context.tone(Hue.track) : const Color(0xFFEBDDC3),
                             onChanged: (v) => g.updateSettings(set(v)),
                             onChangeEnd: (_) => ref.read(audioProvider).sfx('correct'),
                           ),

@@ -35,4 +35,7 @@ enum CustomerState {
 
 enum CustomerMood { idle, happy, excited, confused }
 
+/// Colours of the game: like the device, or always light or dark.
+enum Appearance { system, light, dark }
+
 enum DecorKind { plant, banner, display }

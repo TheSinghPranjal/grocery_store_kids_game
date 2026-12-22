@@ -48,7 +48,7 @@
    "id": "planks_wood",
    "name": "Wooden Planks",
    "pattern": "planks",
-   "color": "#E9C08D",
+   "color": "#F3B873",
    "cost": 0
   },
   {
@@ -62,14 +62,14 @@
    "id": "checks_mint",
    "name": "Mint Checks",
    "pattern": "checks",
-   "color": "#C4E8D4",
+   "color": "#AEEBCB",
    "cost": 60
   },
   {
    "id": "checks_rose",
    "name": "Rose Checks",
    "pattern": "checks",
-   "color": "#FBC9CF",
+   "color": "#FFB9C6",
    "cost": 60
   },
   {
@@ -83,14 +83,14 @@
    "id": "carpet_blue",
    "name": "Blue Carpet",
    "pattern": "carpet",
-   "color": "#B4D5EC",
+   "color": "#9AD0F5",
    "cost": 80
   },
   {
    "id": "carpet_plum",
    "name": "Plum Carpet",
    "pattern": "carpet",
-   "color": "#D3C0EA",
+   "color": "#CBAEF2",
    "cost": 80
   }
  ],
@@ -98,31 +98,31 @@
   {
    "id": "classic",
    "name": "Classic",
-   "color": "#F2856D",
+   "color": "#E8352F",
    "cost": 0
   },
   {
    "id": "leaf",
    "name": "Leafy",
-   "color": "#6DB36B",
+   "color": "#43AD38",
    "cost": 30
   },
   {
    "id": "ocean",
    "name": "Ocean",
-   "color": "#6BA9D6",
+   "color": "#2F92DE",
    "cost": 30
   },
   {
    "id": "berry",
    "name": "Berry",
-   "color": "#E9759A",
+   "color": "#EE4F87",
    "cost": 30
   },
   {
    "id": "royal",
    "name": "Royal",
-   "color": "#9677C2",
+   "color": "#8A55CC",
    "cost": 50
   }
  ],

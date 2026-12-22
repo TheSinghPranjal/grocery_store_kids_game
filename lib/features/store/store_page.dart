@@ -40,6 +40,7 @@ class StorePage extends ConsumerWidget {
     final size = ref.watch(gameProvider.select((s) => s.upgradeLevel(storeId, 'size')));
     final avatar = ref.watch(gameProvider.select((s) => s.avatar));
     ref.read(audioProvider).music(Music.shop);
+    String shopper(int i) => content.customers[(i * 5 + storeId.length) % content.customers.length].id;
     void play(String a) => context.go('/free/$storeId/$a');
     return SketchScaffold(
       title: tr(store.name),
@@ -47,26 +48,26 @@ class StorePage extends ConsumerWidget {
       padded: false,
       background: LayoutBuilder(
         builder: (_, b) {
-          final w = b.maxWidth, h = b.maxHeight, shelfW = w * .26, floor = h * StoreBackdrop.horizon;
+          final w = b.maxWidth, h = b.maxHeight, shelfW = w * .275, floor = h * StoreBackdrop.horizon;
           return Stack(
             children: [
               Positioned.fill(child: StoreBackdrop(storeId: storeId)),
               Positioned(
-                left: w * .06,
+                left: w * .05,
                 top: floor + h * .07 - shelfW / 1.6,
                 width: shelfW,
                 child: _StockedShelf(storeId: storeId, dept: store.departments.first, onTap: () => play('restock')),
               ),
               Positioned(
-                right: w * .06,
+                right: w * .05,
                 top: floor + h * .07 - shelfW / 1.6,
                 width: shelfW,
                 child: _StockedShelf(storeId: storeId, dept: store.departments[store.departments.length > 2 ? 2 : 1], onTap: () => play('restock')),
               ),
               Positioned(
                 left: w * .46,
-                top: floor - h * .2,
-                child: CustomerAvatar(id: avatar, height: h * .33),
+                top: floor - h * .27,
+                child: CustomerAvatar(id: avatar, height: h * .4),
               ),
               Positioned(
                 left: w * .37,
@@ -80,16 +81,25 @@ class StorePage extends ConsumerWidget {
                     children: [
                       Pic(Art.equipment('counter'), width: w * .26),
                       Positioned(
-                        left: w * .03,
-                        top: -h * .1,
-                        child: Pic(Art.equipment('cash_register'), height: h * .13),
+                        left: w * .012,
+                        top: -h * .135,
+                        child: Pic(Art.equipment('cash_register'), height: h * .17),
                       ),
                     ],
                   ),
                 ),
               ),
-              for (var i = 0; i < 2 + size && i < 4; i++)
-                _Stroller(key: ValueKey(i), id: content.customers[(i * 5 + storeId.length) % content.customers.length].id, lane: i, floor: floor, area: Size(w, h)),
+              // Two shoppers look at the shelves; a bigger shop brings more, who walk about.
+              for (var i = 0; i < 2; i++)
+                Positioned(
+                  left: i == 0 ? w * .012 : null,
+                  right: i == 1 ? w * .012 : null,
+                  top: floor + h * .13 - h * .34,
+                  child: IgnorePointer(
+                    child: CustomerAvatar(id: shopper(i), pose: 'back', height: h * .34),
+                  ),
+                ),
+              for (var i = 2; i < 2 + size && i < 4; i++) _Stroller(key: ValueKey(i), id: shopper(i), lane: i, floor: floor, area: Size(w, h)),
             ],
           );
         },
@@ -98,13 +108,10 @@ class StorePage extends ConsumerWidget {
         children: [
           const Spacer(),
           SizedBox(
-            height: 92,
+            height: 98,
             child: Row(
               children: [
-                SizedBox(
-                  width: 156,
-                  child: SketchButton(label: tr('Missions'), icon: 'missions', height: 78, onTap: () => context.go('/store/$storeId/missions')),
-                ),
+                _Tile(width: 134, big: true, color: Hue.green, label: tr('Missions'), image: Art.icon('missions'), onTap: () => context.go('/store/$storeId/missions')),
                 const SizedBox(width: 8),
                 Expanded(
                   child: Center(
@@ -116,31 +123,14 @@ class StorePage extends ConsumerWidget {
                         for (final a in store.activities)
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 4),
-                            child: SketchCard(
-                              padding: const EdgeInsets.fromLTRB(8, 6, 8, 4),
-                              color: a == 'serve' ? Hue.butter : Hue.card,
-                              onTap: () => play(a),
-                              label: activityInfo(a, store).label,
-                              child: SizedBox(
-                                width: 74,
-                                child: Column(
-                                  children: [
-                                    Expanded(child: Pic(activityInfo(a, store).image)),
-                                    Text(activityInfo(a, store).label, style: Txt.caption.copyWith(fontSize: 14), maxLines: 1),
-                                  ],
-                                ),
-                              ),
-                            ),
+                            child: _Tile(width: 88, color: a == 'serve' ? Hue.butter : Hue.card, label: activityInfo(a, store).label, image: activityInfo(a, store).image, onTap: () => play(a)),
                           ),
                       ],
                     ),
                   ),
                 ),
                 const SizedBox(width: 8),
-                SizedBox(
-                  width: 142,
-                  child: SketchButton(label: tr('Manage'), icon: 'inventory', color: Hue.yellow, height: 78, onTap: () => context.go('/store/$storeId/manage?tab=stock')),
-                ),
+                _Tile(width: 128, big: true, color: Hue.yellow, label: tr('Manage'), image: Art.icon('inventory'), onTap: () => context.go('/store/$storeId/manage?tab=stock')),
               ],
             ),
           ),
@@ -149,6 +139,40 @@ class StorePage extends ConsumerWidget {
       ),
     );
   }
+}
+
+/// Picture above its name: the big buttons along the bottom.
+class _Tile extends StatelessWidget {
+  const _Tile({required this.width, required this.color, required this.label, required this.image, required this.onTap, this.big = false});
+  final double width;
+  final Color color;
+  final String label, image;
+  final VoidCallback onTap;
+  final bool big;
+  @override
+  Widget build(BuildContext context) => Pressable(
+    onTap: onTap,
+    label: label,
+    child: SizedBox(
+      width: width,
+      child: CustomPaint(
+        painter: SketchPainter.of(context, color: color, radius: 24, stroke: 2.6),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(11, 8, 11, 9),
+          child: Column(
+            children: [
+              Expanded(child: Pic(image)),
+              const SizedBox(height: 2),
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(label, maxLines: 1, style: big && color == Hue.green ? outlined(Txt.heading, width: 1.1) : (big ? Txt.heading : Txt.caption).copyWith(fontWeight: FontWeight.w700)),
+              ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 /// Shows the real stock, so buying and filling visibly change the shop.

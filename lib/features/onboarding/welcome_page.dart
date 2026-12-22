@@ -33,7 +33,7 @@ class _WelcomePageState extends ConsumerState<WelcomePage> {
     child: Stack(
       fit: StackFit.expand,
       children: [
-        Pic(Art.background('home', 'splash'), fit: BoxFit.cover),
+        Scenery(child: Pic(Art.background('home', 'splash'), fit: BoxFit.cover)),
         SafeArea(
           minimum: const EdgeInsets.all(Gap.margin),
           child: Column(

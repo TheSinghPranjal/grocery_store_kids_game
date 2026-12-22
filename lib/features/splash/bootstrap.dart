@@ -23,13 +23,21 @@ class Bootstrap extends StatefulWidget {
 
 class _BootstrapState extends State<Bootstrap> {
   late Future<Widget> _start = _load();
+  AudioService? _audio;
+
+  @override
+  void dispose() {
+    _audio?.dispose();
+    super.dispose();
+  }
 
   Future<Widget> _load() async {
     final shown = Future<void>.delayed(const Duration(milliseconds: 1500));
     final content = await loadContent(rootBundle.loadString);
     final repo = FileSaveRepository(await getApplicationSupportDirectory());
     final loaded = await repo.load(content);
-    final audio = AudioService();
+    _audio?.dispose();
+    final audio = _audio = AudioService();
     await audio.start();
     await shown;
     return ProviderScope(
@@ -53,7 +61,7 @@ class SplashScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => MaterialApp(
     debugShowCheckedModeBanner: false,
-    theme: buildTheme(),
+    theme: lightTheme,
     builder: (_, child) => DesignScaler(child: child!),
     home: Material(
       child: Stack(
@@ -76,7 +84,7 @@ class SplashScreen extends StatelessWidget {
                 else
                   TextButton(
                     onPressed: onRetry,
-                    child: const Text('The shop could not open. Tap to try again.', style: Txt.heading),
+                    child: const Text('The shop could not open. Tap to try again.', style: TextStyle(fontSize: 22, height: 1.1, color: Hue.ink)),
                   ),
               ],
             ),

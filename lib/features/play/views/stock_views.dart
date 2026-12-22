@@ -78,7 +78,7 @@ class _RestockViewState extends State<RestockView> {
         Wobble(
           trigger: play.wrongTick,
           child: SketchPanel(
-            color: const Color(0xFFE2B37C),
+            color: Hue.wood,
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             child: SizedBox(
               height: 72,
@@ -98,9 +98,9 @@ class _RestockViewState extends State<RestockView> {
                             duration: const Duration(milliseconds: 120),
                             margin: const EdgeInsets.symmetric(horizontal: 2),
                             decoration: BoxDecoration(
-                              color: picked == i ? Hue.yellow : null,
+                              color: picked == i ? context.tone(Hue.yellow) : null,
                               borderRadius: BorderRadius.circular(14),
-                              border: picked == i ? Border.all(color: Hue.ink, width: 2) : null,
+                              border: picked == i ? Border.all(color: context.tone(Hue.ink), width: 2) : null,
                             ),
                             child: Pic(c.product(id).image, size: 68),
                           ),
@@ -294,7 +294,11 @@ class WeighView extends StatelessWidget {
                   children: [
                     SizedBox(width: b.maxWidth, height: b.maxHeight),
                     if (bagging) Pic(Art.equipment('produce_bag'), height: 210) else Pic(Art.equipment('scale'), height: 190),
-                    if (!bagging) Positioned(bottom: 52, child: Text(WeighingService.format(s.grams), style: Txt.title.copyWith(fontSize: 26))),
+                    if (!bagging)
+                      Positioned(
+                        bottom: 52,
+                        child: OnPicture(child: Text(WeighingService.format(s.grams), style: Txt.title.copyWith(fontSize: 26))),
+                      ),
                     Positioned(
                       bottom: bagging ? 40 : 128,
                       width: 230,
@@ -374,16 +378,18 @@ class _Label extends StatelessWidget {
   final Product p;
   final WeighSession s;
   @override
-  Widget build(BuildContext context) => SketchPanel(
-    color: Colors.white,
-    radius: 8,
-    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-    child: Column(
-      children: [
-        Text(tr(p.name), style: Txt.body),
-        Text(WeighingService.format(s.grams), style: Txt.caption),
-        Price(s.price),
-      ],
+  Widget build(BuildContext context) => OnPicture(
+    child: SketchPanel(
+      color: Colors.white,
+      radius: 8,
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      child: Column(
+        children: [
+          Text(tr(p.name), style: Txt.body),
+          Text(WeighingService.format(s.grams), style: Txt.caption),
+          Price(s.price),
+        ],
+      ),
     ),
   );
 }

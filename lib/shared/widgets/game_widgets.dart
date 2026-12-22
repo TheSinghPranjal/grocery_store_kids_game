@@ -40,63 +40,69 @@ class StoreBackdrop extends ConsumerWidget {
         );
         final items = [for (final i in d.items) content.decor(i)];
         final stand = items.where((i) => i.kind != DecorKind.banner).toList();
-        return ClipRect(
-          child: Stack(
-            children: [
-              Positioned(left: 0, right: 0, top: 0, height: y + 1, child: tinted(Art.wall, content.decor(d.wall).color!)),
-              Positioned(left: 0, right: 0, top: y, bottom: 0, child: tinted(Art.floor(floor.pattern!), floor.color!)),
-              Positioned(
-                left: 0,
-                right: 0,
-                top: 0,
-                height: y,
-                child: Pic(store.details, fit: BoxFit.fill),
-              ),
-              if (showSign)
+        return Scenery(
+          child: ClipRect(
+            child: Stack(
+              children: [
+                Positioned(left: 0, right: 0, top: 0, height: y + 1, child: tinted(Art.wall, content.decor(d.wall).color!)),
+                Positioned(left: 0, right: 0, top: y, bottom: 0, child: tinted(Art.floor(floor.pattern!), floor.color!)),
                 Positioned(
-                  left: w * .38,
-                  width: w * .24,
-                  top: h * .2,
-                  height: h * .15,
-                  child: CustomPaint(
-                    painter: SketchPainter(color: hexColor(content.decor(d.sign).color!), radius: 14, stroke: 2.6),
-                    child: Padding(
-                      padding: const EdgeInsets.all(8),
-                      child: FittedBox(
-                        child: Text(
-                          tr(store.name),
-                          style: Txt.title.copyWith(
-                            color: Colors.white,
-                            shadows: const [Shadow(color: Hue.ink, blurRadius: 1, offset: Offset(1, 1.4))],
-                          ),
+                  left: 0,
+                  right: 0,
+                  top: 0,
+                  height: y,
+                  child: Pic(store.details, fit: BoxFit.fill),
+                ),
+                if (showSign)
+                  Positioned(
+                    left: w * .365,
+                    width: w * .27,
+                    top: h * .13,
+                    height: h * .25,
+                    child: CustomPaint(
+                      painter: SignPainter(hexColor(content.decor(d.sign).color!)),
+                      child: Padding(
+                        padding: EdgeInsets.fromLTRB(w * .02, h * .04, w * .02, h * .025),
+                        child: FittedBox(
+                          child: Text(twoLines(tr(store.name)), textAlign: TextAlign.center, style: outlined(Txt.title)),
                         ),
                       ),
                     ),
                   ),
-                ),
-              if (showItems) ...[
-                for (final b in items.where((i) => i.kind == DecorKind.banner))
-                  Positioned(
-                    left: w * .34,
-                    width: w * .32,
-                    top: h * .08,
-                    child: Pic(Art.decor(b.id), fit: BoxFit.fitWidth),
-                  ),
-                for (final (i, s) in stand.indexed)
-                  Positioned(
-                    left: w * const [.015, .895, .27, .66, .46][i % 5],
-                    width: w * .095,
-                    top: y - h * .13,
-                    height: h * .24,
-                    child: Pic(Art.decor(s.id), alignment: Alignment.bottomCenter),
-                  ),
+                if (showItems) ...[
+                  for (final b in items.where((i) => i.kind == DecorKind.banner))
+                    Positioned(
+                      left: w * .34,
+                      width: w * .32,
+                      top: h * .08,
+                      child: Pic(Art.decor(b.id), fit: BoxFit.fitWidth),
+                    ),
+                  for (final (i, s) in stand.indexed)
+                    Positioned(
+                      left: w * const [.015, .895, .27, .66, .46][i % 5],
+                      width: w * .095,
+                      top: y - h * .13,
+                      height: h * .24,
+                      child: Pic(Art.decor(s.id), alignment: Alignment.bottomCenter),
+                    ),
+                ],
               ],
-            ],
+            ),
           ),
         );
       },
     );
   }
+}
+
+/// Breaks a longer name at the space nearest its middle.
+String twoLines(String s) {
+  if (s.length < 11 || !s.contains(' ')) return s;
+  final spaces = [
+    for (var i = 0; i < s.length; i++)
+      if (s[i] == ' ') i,
+  ]..sort((a, b) => (a * 2 - s.length).abs().compareTo((b * 2 - s.length).abs()));
+  return s.replaceRange(spaces.first, spaces.first + 1, '\n');
 }
 
 /// A character that breathes gently, or walks when [walking].
@@ -187,7 +193,10 @@ class Movable extends ConsumerWidget {
         child: IgnorePointer(
           child: SizedBox.square(
             dimension: dragSize,
-            child: FittedBox(child: Transform.rotate(angle: -.08, child: child)),
+            child: Material(
+              type: MaterialType.transparency,
+              child: FittedBox(child: Transform.rotate(angle: -.08, child: child)),
+            ),
           ),
         ),
       ),
@@ -378,7 +387,7 @@ class ProductCard extends StatelessWidget {
           ),
         ),
         Text(tr(product.name), style: Txt.caption, maxLines: 1, overflow: TextOverflow.ellipsis),
-        if (locked) Text(tr('Level {n}', {'n': product.level}), style: Txt.caption.copyWith(color: Hue.soft)) else ?footer,
+        if (locked) Text(tr('Level {n}', {'n': product.level}), style: Txt.caption.copyWith(color: context.tone(Hue.soft))) else ?footer,
       ],
     ),
   );
@@ -415,7 +424,7 @@ class InventoryBadge extends StatelessWidget {
   final int count;
   @override
   Widget build(BuildContext context) => CustomPaint(
-    painter: SketchPainter(color: count == 0 ? Hue.coral : Hue.card, radius: 10, stroke: 1.4, shadow: false),
+    painter: SketchPainter.of(context, color: count == 0 ? Hue.coral : Hue.card, radius: 10, stroke: 1.4, shadow: false),
     child: Padding(
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
       child: Text('×$count', style: Txt.caption.copyWith(fontSize: 14)),

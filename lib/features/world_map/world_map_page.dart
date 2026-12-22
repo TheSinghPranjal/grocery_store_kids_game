@@ -96,7 +96,7 @@ class WorldMapPage extends ConsumerWidget {
       background: Stack(
         fit: StackFit.expand,
         children: [
-          Pic(Art.background('world_map', 'world_map'), fit: BoxFit.fill),
+          Scenery(child: Pic(Art.background('world_map', 'world_map'), fit: BoxFit.fill)),
           LayoutBuilder(
             builder: (_, b) {
               final w = b.maxWidth * .135, h = w * .92;
@@ -158,7 +158,7 @@ class _Building extends StatelessWidget {
           ),
           SketchPanel(
             radius: 10,
-            color: open ? Hue.card : const Color(0xFFEFE6D6),
+            color: open ? Hue.card : Hue.locked,
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
             child: Text(open ? tr(store.name) : tr('Level {n}', {'n': store.level}), style: Txt.caption.copyWith(fontSize: 14), maxLines: 1, overflow: TextOverflow.ellipsis),
           ),

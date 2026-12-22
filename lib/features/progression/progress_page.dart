@@ -188,13 +188,13 @@ class _Shops extends ConsumerWidget {
         final s = c.stores[i], on = open.contains(s.id);
         return SketchCard(
           label: tr(s.name),
-          color: on ? Hue.card : const Color(0xFFEFE6D6),
+          color: on ? Hue.card : Hue.locked,
           onTap: () => context.go(on ? '/store/${s.id}' : '/world'),
           child: Column(
             children: [
               Expanded(child: Pic(s.building, grey: !on)),
               Text(tr(s.name), style: Txt.caption, maxLines: 1, overflow: TextOverflow.ellipsis),
-              Text(on ? tr('Open') : tr('Level {n}', {'n': s.level}), style: Txt.caption.copyWith(color: Hue.soft)),
+              Text(on ? tr('Open') : tr('Level {n}', {'n': s.level}), style: Txt.caption.copyWith(color: context.tone(Hue.soft))),
             ],
           ),
         );

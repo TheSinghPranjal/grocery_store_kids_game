@@ -1,4 +1,4 @@
-"""Hand-drawn sketch renderer: wobbly pencil lines over watercolour fills.
+"""Hand-drawn sketch renderer: bold pencil lines over bright crayon fills.
 
 All artwork is made with this one module so every image shares the same paper
 grain, pencil weight, light direction (top-left) and palette. Coordinates are
@@ -10,16 +10,18 @@ import random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-INK = "#5A4638"
+INK = "#3E2618"
+BOLD = 1.22   # outline weight
+VIVID = 1.22  # colour strength of the finished picture
 PAL = {
     "ink": INK, "cream": "#FFF6E1", "paper": "#FFFBF0", "white": "#FFFDF7",
-    "coral": "#F2856D", "red": "#E5604D", "peach": "#FAB98A", "orange": "#F59B4B",
-    "yellow": "#FAD25A", "butter": "#FCE79A", "sage": "#A9CB8E", "green": "#6DB36B",
-    "dgreen": "#4A8F57", "mint": "#A6DCC4", "teal": "#5BB5AE", "sky": "#A9D8EE",
-    "blue": "#6BA9D6", "navy": "#4A6D9C", "lav": "#C3AEE0", "purple": "#9677C2",
-    "pink": "#F7A8BC", "rose": "#E9759A", "wood": "#D9A66C", "dwood": "#A97445",
-    "brown": "#8E5E3B", "choc": "#6E4630", "tan": "#EBCB9C", "grey": "#C9C6BF",
-    "dgrey": "#8D8A86", "black": "#55504E", "silver": "#DDE3E6", "gold": "#F0BC42",
+    "coral": "#F4634C", "red": "#E5352F", "peach": "#FFAE73", "orange": "#FF8F1F",
+    "yellow": "#FFCE2E", "butter": "#FFE684", "sage": "#9AD267", "green": "#4DB33D",
+    "dgreen": "#2F8A35", "mint": "#93E3C0", "teal": "#22B5B5", "sky": "#8AD4F7",
+    "blue": "#3D9BE0", "navy": "#2F62AE", "lav": "#C09CEE", "purple": "#8A55CC",
+    "pink": "#FF97B8", "rose": "#EE4F87", "wood": "#E09F52", "dwood": "#A8682F",
+    "brown": "#8E5329", "choc": "#66391F", "tan": "#F2C888", "grey": "#C9C6BF",
+    "dgrey": "#8D8A86", "black": "#55504E", "silver": "#DDE3E6", "gold": "#F8B820",
 }
 
 
@@ -232,7 +234,7 @@ class Sketch:
         m = self._mask(lambda d, q: d.polygon([((x - x0) * q, (y - y0) * q) for x, y in p], fill=255), *b)
         ox, oy = self.rnd.randrange(_N), self.rnd.randrange(_N)
         base = rgb(col)
-        v = 1 + .075 * crop("wash", ox, oy, w, h) + .025 * crop("grain", ox, oy, w, h)
+        v = 1 + .045 * crop("wash", ox, oy, w, h) + .045 * crop("grain", ox, oy, w, h)
         # soft light from the top-left, pencil hatching in the shadow side
         gx = (np.arange(w) / max(w, 1))[None, :]
         gy = (np.arange(h) / max(h, 1))[:, None]
@@ -250,7 +252,7 @@ class Sketch:
         self._over(b, np.clip(out, 0, 1), m * alpha)
 
     def line(self, pts, col=INK, lw=None, closed=False, alpha=.92, wob=None, passes=2):
-        lw = (self.lw if lw is None else lw) * self.s * min(1, max(self.zoom, .55))
+        lw = (self.lw if lw is None else lw) * BOLD * self.s * min(1, max(self.zoom, .55))
         px = self._px(pts)
         for k in range(passes):
             p = self._wobble(px, closed, (self.wob if wob is None else wob) * (1 if k == 0 else 1.25))
@@ -283,7 +285,7 @@ class Sketch:
         if col is not None:
             self.fill(pts, col, alpha, shade)
         if lw != 0:
-            self.line(pts, ink or (mix(INK, col, .16) if col else INK), lw, True)
+            self.line(pts, ink or (mix(INK, col, .05) if col else INK), lw, True)
 
     def dot(self, x, y, r, col=INK, alpha=1.0):
         self.fill(ell(x, y, r), col, alpha, 0, wob=.05)
@@ -296,7 +298,8 @@ class Sketch:
         self.line([(x, y), (x - .4, y + h)], col, w, alpha=.75, passes=1)
 
     def image(self):
-        out = np.dstack([self.c, self.a])
+        grey = self.c.mean(2, keepdims=True)
+        out = np.dstack([grey + (self.c - grey) * VIVID, self.a])
         return Image.fromarray((np.clip(out, 0, 1) * 255 + .5).astype(np.uint8), "RGBA")
 
     def save(self, path):

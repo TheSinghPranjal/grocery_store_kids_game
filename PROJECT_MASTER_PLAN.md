@@ -55,7 +55,7 @@ None that the game refers to. Store listing graphics are not made.
 - Not tried on a physical device, an Android emulator, or with children.
 - Sounds and music are synthesised and have not been judged by ear.
 - English only; other languages need a translation table in `lib/app/i18n.dart`.
-- Android releases are signed with the debug key; iOS needs a development team.
+- Android releases are unsigned until an upload key is added (`docs/release/release_checklist.md`); iOS needs a development team.
 - The screen list is covered by pages, tabs, panels and activity steps, not 95 separate routes.
 
 - Run release builds and on-device tests one after another: both rewrite the generated plugin list, and running them together breaks the build.

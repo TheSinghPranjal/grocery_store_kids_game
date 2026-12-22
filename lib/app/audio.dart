@@ -24,17 +24,21 @@ class AudioService {
     try {
       await f();
     } catch (e) {
-      debugPrint('audio: $e');
+      if (kDebugMode) debugPrint('audio: $e');
     }
   }
+
+  /// The game never shows a playing position. Without this the plugin asks the
+  /// device for it on every frame, for every player.
+  AudioPlayer _player() => AudioPlayer()..positionUpdater = null;
 
   Future<void> start() => _safe(() async {
     await AudioPlayer.global.setAudioContext(AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers, respectSilence: true).build());
     for (var i = 0; i < 4; i++) {
-      _pool.add(AudioPlayer()..setReleaseMode(ReleaseMode.stop));
+      _pool.add(_player()..setReleaseMode(ReleaseMode.stop));
     }
-    _music = AudioPlayer();
-    _ambience = AudioPlayer();
+    _music = _player();
+    _ambience = _player();
     await _music!.setReleaseMode(ReleaseMode.loop);
     await _ambience!.setReleaseMode(ReleaseMode.loop);
   });

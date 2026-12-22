@@ -100,7 +100,7 @@ class MissionCard extends StatelessWidget {
   Widget build(BuildContext context) => SketchCard(
     onTap: onTap,
     label: tr(mission.title),
-    color: lock != null ? const Color(0xFFEFE6D6) : (stars != null ? Hue.sage : Hue.card),
+    color: lock != null ? Hue.locked : (stars != null ? Hue.sage : Hue.card),
     child: Row(
       children: [
         SizedBox(
@@ -115,7 +115,7 @@ class MissionCard extends StatelessWidget {
             children: [
               Text(tr(mission.title), style: Txt.body, maxLines: 2, overflow: TextOverflow.ellipsis),
               const SizedBox(height: 3),
-              lock != null ? Text(tr(lock!), style: Txt.caption.copyWith(color: Hue.soft)) : (stars != null ? StarRow(stars!) : Row(children: [Price(mission.coins, size: 20)])),
+              lock != null ? Text(tr(lock!), style: Txt.caption.copyWith(color: context.tone(Hue.soft))) : (stars != null ? StarRow(stars!) : Row(children: [Price(mission.coins, size: 20)])),
             ],
           ),
         ),

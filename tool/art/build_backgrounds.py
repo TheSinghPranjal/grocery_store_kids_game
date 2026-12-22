@@ -57,14 +57,35 @@ def floor(kind):
 for k in ("planks", "tiles", "checks", "stone", "carpet"): R[f"shared/background_shared_floor_{k}.webp"] = (102, lambda k=k: floor(k))
 
 
+def arch(x, y, w, h):
+    """Round-topped wooden window with a garden outside"""
+    r = w * .3; out = [(x, y + h)] + [(x, y + r)] + ell(x + w / 2, y + r, w / 2, r, 0, 180, 360) + [(x + w, y + r), (x + w, y + h)]
+    S(out, "wood", lw=2); q = 6; X, Y, WW, HH = x + q, y + q, w - 2 * q, h - q; r2 = r - 2
+    S([(X, Y + HH)] + ell(X + WW / 2, Y + r2, WW / 2, r2, 0, 180, 360) + [(X + WW, Y + HH)], "#6CC8FA", lw=1.4)
+    cloud(X + 8, Y + 12, .42); cloud(X + WW * .58, Y + 9, .42)
+    for a, b, k, c in ((0, .52, .72, "sage"), (.55, .46, .72, "sage"), (.22, .66, .7, "green"), (.0, .72, .5, "green"), (.62, .7, .56, "green")): bush(X + WW * a, Y + HH * b, k, c)
+    flat_fill(X, Y + HH - 7, WW, 8, "green"); L([(X + WW / 2, Y), (X + WW / 2, Y + HH)], "white", 4); L([(X, Y + HH * .55), (X + WW, Y + HH * .55)], "white", 4); B(x - 5, y + h - 4, w + 10, 8, "wood", 3, lw=1.8)
+def plant(x, y, k=1, pot="yellow"):
+    with g.at(x, y, k):
+        [S(leaf(0, 0, n, 17, a), c, lw=1.5) for a, n, c in ((-160, 34, "green"), (-20, 34, "green"), (-138, 44, "sage"), (-42, 44, "sage"), (-115, 52, "green"), (-65, 52, "green"), (-90, 56, "sage"))]
+        S([(-15, 0), (15, 0), (11, 30), (-11, 30)], pot, lw=1.8); B(-18, -4, 36, 9, pot, 3, lw=1.8)
+def vine(x, side):
+    r = random.Random(x + 9)
+    for i in range(22):
+        t = i / 22; a = x + side * r.random() * 42 * (1 - t); b = 18 + t * 66
+        S(leaf(a, b, 17, 11, (60 if side > 0 else 120) + r.randrange(-35, 35)), ("green", "sage", "dgreen")[i % 3], lw=1.2)
 def details(c, ems, lamp, n):
-    """valance on top, a window, a blank sign board (name is drawn by the app), pictures, lamps"""
+    """valance on top, arched windows, pictures, lit lamps, plants; the app draws the sign and its name"""
+    vine(-6, 1); vine(486, -1)
+    arch(26, 44, 88, 66); arch(366, 44, 88, 66); plant(126, 84, .56, c if c != "green" else "yellow"); plant(354, 84, .56, c if c != "green" else "yellow")
+    for x in (112, 340): B(x, 99, 28, 6, "wood", 2, lw=1.6)
+    pic(143, 60, ems[0], "butter", .82); pic(306, 60, ems[1], "#CFF3F0", .82)
+    for x in (174, 306):
+        for q, a in ((30, .16), (21, .2), (13, .26)): g.fill(ell(x, 44, q, q * .9), "#FFE66B", a, 0, wob=.05)
+        pendant(x, 26, lamp)
     for i in range(16):
-        x = i * 30; q = c if i % 2 == 0 else "white"; S([(x, -4), (x + 30, -4), (x + 30, 15)] + ell(x + 15, 15, 15, 8, 0, 0, 180) + [(x, 15)], q, lw=1.2)
-    window(24, 42, 92, 62, "white"); window(364, 42, 92, 62, "white")
-    LC([(16, 38), (70, 33), (124, 38)], c, 5); [S(curve(p), light(c, .25), lw=1.2) for p in ([(18, 38), (42, 36), (36, 74), (22, 92), (16, 90)], [(122, 38), (98, 36), (104, 74), (118, 92), (124, 90)])]
-    LC([(356, 38), (410, 33), (464, 38)], c, 5); [S(curve(p), light(c, .25), lw=1.2) for p in ([(358, 38), (382, 36), (376, 74), (362, 92), (356, 90)], [(462, 38), (438, 36), (444, 74), (458, 92), (464, 90)])]
-    pic(136, 56, ems[0], "butter", .9); pic(310, 56, ems[1], "#DDF0EC", .9); pendant(152, 24, lamp); pendant(328, 24, lamp)
+        x = i * 30; q = c if i % 2 == 0 else "white"; S([(x, -4), (x + 30, -4), (x + 30, 15)] + ell(x + 15, 15, 15, 8, 0, 0, 180) + [(x, 15)], q, lw=1.7)
+    plant(166, 143, .72); plant(314, 143, .72)
 DT = {"grocery": ("green", ("apple", "carrot"), "yellow"), "mini_mart": ("blue", ("bolt", "cup"), "coral"), "bakery": ("coral", ("cookie", "wheat"), "yellow"), "toy_store": ("red", ("rocket", "star"), "blue"), "fashion": ("purple", ("heart", "flower"), "pink"),
       "bookstore": ("navy", ("star", "sun"), "coral"), "flower_gift": ("pink", ("flower", "leaf"), "lav"), "pet_store": ("orange", ("paw", "dog"), "teal"), "home_kitchen": ("teal", ("cup", "heart"), "yellow"), "electronics": ("navy", ("bolt", "bird"), "teal")}
 for k, a in DT.items(): R[f"{k}/background_store_{k}_details.webp"] = (170, lambda k=k, a=a: details(*a, k))

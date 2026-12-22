@@ -41,7 +41,7 @@ class _HomePageState extends ConsumerState<HomePage> {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          Pic(Art.background('home', 'home'), fit: BoxFit.cover),
+          Scenery(child: Pic(Art.background('home', 'home'), fit: BoxFit.cover)),
           SafeArea(
             minimum: const EdgeInsets.fromLTRB(Gap.margin, 6, Gap.margin, 10),
             child: LayoutBuilder(
@@ -184,7 +184,7 @@ class _LevelChip extends StatelessWidget {
           alignment: Alignment.center,
           children: [
             Pic(Art.ui('level_badge'), size: 40),
-            Text('$level', style: Txt.heading),
+            OnPicture(child: Text('$level', style: Txt.heading)),
           ],
         ),
         const SizedBox(width: 8),

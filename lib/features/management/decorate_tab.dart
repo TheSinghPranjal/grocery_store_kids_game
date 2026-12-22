@@ -78,7 +78,7 @@ class _DecorateTabState extends ConsumerState<DecorateTab> {
                     child: DecoratedBox(
                       position: DecorationPosition.foreground,
                       decoration: BoxDecoration(
-                        border: Border.all(color: Hue.ink, width: 3),
+                        border: Border.all(color: context.tone(Hue.ink), width: 3),
                         borderRadius: BorderRadius.circular(14),
                       ),
                       child: ClipRRect(
@@ -151,7 +151,7 @@ class _DecorateTabState extends ConsumerState<DecorateTab> {
                                     ),
                             ),
                             Text(tr(d.name), style: Txt.caption.copyWith(fontSize: 13), maxLines: 1, overflow: TextOverflow.ellipsis),
-                            shops.owns(game, d) ? Text(tr('Yours'), style: Txt.caption.copyWith(fontSize: 13, color: Hue.soft)) : Price(d.cost, size: 16),
+                            shops.owns(game, d) ? Text(tr('Yours'), style: Txt.caption.copyWith(fontSize: 13, color: context.tone(Hue.soft))) : Price(d.cost, size: 16),
                           ],
                         ),
                       ),

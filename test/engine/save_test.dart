@@ -53,6 +53,31 @@ void main() {
     expect((await r.load(c)).state.coins, 111);
   });
 
+  test('wrong types inside a save are caught while loading', () async {
+    final r = FileSaveRepository(dir);
+    await r.save(GameState.fresh(c).copyWith(coins: 111));
+    File('${dir.path}/save.json').renameSync('${dir.path}/save.bak');
+    for (final bad in [
+      {
+        'counters': {'customers': 'many'},
+      },
+      {
+        'upgrades': {
+          'grocery': {'shelves': 'two'},
+        },
+      },
+      {
+        'daily': {
+          'counters': {'scanned': true},
+        },
+      },
+    ]) {
+      File('${dir.path}/save.json').writeAsStringSync(jsonEncode({'version': 2, 'state': bad}));
+      final l = await r.load(c);
+      expect([l.outcome, l.state.coins], [LoadOutcome.recovered, 111], reason: '$bad');
+    }
+  });
+
   test('version 1 saves are migrated and unknown ids dropped', () async {
     File('${dir.path}/save.json').writeAsStringSync(
       jsonEncode({

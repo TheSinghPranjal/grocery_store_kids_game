@@ -682,7 +682,7 @@ class Mystery extends StatelessWidget {
       child: Center(
         child: Text(
           '?',
-          style: Txt.title.copyWith(fontSize: size * .5, height: 1, color: Hue.soft),
+          style: Txt.title.copyWith(fontSize: size * .5, height: 1, color: context.tone(Hue.soft)),
         ),
       ),
     ),

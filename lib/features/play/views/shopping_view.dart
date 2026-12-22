@@ -90,7 +90,7 @@ class _ShoppingViewState extends ConsumerState<ShoppingView> {
                                   page = 0;
                                 }),
                                 child: CustomPaint(
-                                  painter: SketchPainter(color: x.id == d.id ? Hue.yellow : Hue.card, radius: 14, stroke: x.id == d.id ? 3 : 1.8),
+                                  painter: SketchPainter.of(context, color: x.id == d.id ? Hue.yellow : Hue.card, radius: 14, stroke: x.id == d.id ? 3 : 1.8),
                                   child: Padding(
                                     padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
                                     child: Row(

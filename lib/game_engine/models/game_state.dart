@@ -1,4 +1,5 @@
 import 'content.dart';
+import 'enums.dart';
 
 Map<K, V> _with<K, V>(Map<K, V> m, K k, V v) => {...m, k: v};
 
@@ -26,7 +27,7 @@ class StoreDecoration {
     wall: j['wall'] as String? ?? 'cream',
     floor: j['floor'] as String? ?? 'planks_wood',
     sign: j['sign'] as String? ?? 'classic',
-    items: (j['items'] as List? ?? const []).cast<String>(),
+    items: List<String>.from(j['items'] as List? ?? const []),
   );
   final String wall, floor, sign;
   final List<String> items;
@@ -36,7 +37,17 @@ class StoreDecoration {
 }
 
 class GameSettings {
-  const GameSettings({this.sound = .8, this.music = .5, this.ambience = .4, this.reducedMotion = false, this.tapOnly = false, this.leftHanded = false, this.autoHints = true, this.language = 'en'});
+  const GameSettings({
+    this.sound = .8,
+    this.music = .5,
+    this.ambience = .4,
+    this.reducedMotion = false,
+    this.tapOnly = false,
+    this.leftHanded = false,
+    this.autoHints = true,
+    this.language = 'en',
+    this.appearance = Appearance.system,
+  });
   factory GameSettings.fromJson(Json j) {
     double v(String k, double d) => ((j[k] as num?)?.toDouble() ?? d).clamp(0, 1);
     return GameSettings(
@@ -48,22 +59,36 @@ class GameSettings {
       leftHanded: j['leftHanded'] as bool? ?? false,
       autoHints: j['autoHints'] as bool? ?? true,
       language: j['language'] as String? ?? 'en',
+      appearance: Appearance.values.asNameMap()[j['appearance']] ?? Appearance.system,
     );
   }
   final double sound, music, ambience;
   final bool reducedMotion, tapOnly, leftHanded, autoHints;
   final String language;
-  GameSettings copyWith({double? sound, double? music, double? ambience, bool? reducedMotion, bool? tapOnly, bool? leftHanded, bool? autoHints, String? language}) => GameSettings(
-    sound: sound ?? this.sound,
-    music: music ?? this.music,
-    ambience: ambience ?? this.ambience,
-    reducedMotion: reducedMotion ?? this.reducedMotion,
-    tapOnly: tapOnly ?? this.tapOnly,
-    leftHanded: leftHanded ?? this.leftHanded,
-    autoHints: autoHints ?? this.autoHints,
-    language: language ?? this.language,
-  );
-  Json toJson() => {'sound': sound, 'music': music, 'ambience': ambience, 'reducedMotion': reducedMotion, 'tapOnly': tapOnly, 'leftHanded': leftHanded, 'autoHints': autoHints, 'language': language};
+  final Appearance appearance;
+  GameSettings copyWith({double? sound, double? music, double? ambience, bool? reducedMotion, bool? tapOnly, bool? leftHanded, bool? autoHints, String? language, Appearance? appearance}) =>
+      GameSettings(
+        sound: sound ?? this.sound,
+        music: music ?? this.music,
+        ambience: ambience ?? this.ambience,
+        reducedMotion: reducedMotion ?? this.reducedMotion,
+        tapOnly: tapOnly ?? this.tapOnly,
+        leftHanded: leftHanded ?? this.leftHanded,
+        autoHints: autoHints ?? this.autoHints,
+        language: language ?? this.language,
+        appearance: appearance ?? this.appearance,
+      );
+  Json toJson() => {
+    'sound': sound,
+    'music': music,
+    'ambience': ambience,
+    'reducedMotion': reducedMotion,
+    'tapOnly': tapOnly,
+    'leftHanded': leftHanded,
+    'autoHints': autoHints,
+    'language': language,
+    'appearance': appearance.name,
+  };
 }
 
 /// A mission in progress. Resuming restarts the current step.
@@ -83,7 +108,7 @@ class DailyState {
   const DailyState({this.day = '', this.counters = const {}, this.claimed = const {}, this.coinsEarned = 0});
   factory DailyState.fromJson(Json j) => DailyState(
     day: j['day'] as String? ?? '',
-    counters: (j['counters'] as Map? ?? const {}).cast<String, int>(),
+    counters: Map<String, int>.from(j['counters'] as Map? ?? const {}),
     claimed: (j['claimed'] as List? ?? const []).cast<String>().toSet(),
     coinsEarned: j['coins'] as int? ?? 0,
   );
@@ -144,12 +169,12 @@ class GameState {
                 if (c.products.containsKey(p.key)) p.key: StockRecord.fromJson(m(p.value)),
             },
       },
-      upgrades: {for (final e in m(j['upgrades']).entries) e.key: m(e.value).cast<String, int>()},
+      upgrades: {for (final e in m(j['upgrades']).entries) e.key: Map<String, int>.from(e.value as Map)},
       decorations: {for (final e in m(j['decorations']).entries) e.key: StoreDecoration.fromJson(m(e.value))},
       ownedDecor: s('ownedDecor').intersection(decorIds),
       staff: s('staff'),
       claimedAchievements: s('claimedAchievements'),
-      counters: m(j['counters']).cast<String, int>(),
+      counters: Map<String, int>.from(j['counters'] as Map? ?? const {}),
       settings: GameSettings.fromJson(m(j['settings'])),
       tutorialsSeen: s('tutorialsSeen'),
       daily: DailyState.fromJson(m(j['daily'])),

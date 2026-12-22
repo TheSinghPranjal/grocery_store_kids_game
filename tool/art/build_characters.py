@@ -26,7 +26,7 @@ CAST = {
  "toy_kid": P(skin="b", hair="black", style="bob", top="red", leg="blue", stripe="yellow", k=.74),
  "pet_owner": P(skin="a", hair="red", style="pony", top="mint", leg="navy", k=.95, dog=1),
 }
-POSES = "idle walk_a walk_b shop wait happy confused excited pay sad".split()
+POSES = "idle walk_a walk_b shop wait happy confused excited pay sad back".split()
 
 
 def head(c, mood, x=60, y=44, r=22):
@@ -65,6 +65,25 @@ def head(c, mood, x=60, y=44, r=22):
     if c.get("glasses"): [E(x + d, ey, 7, 6.6, None, lw=1.6, ink="dgrey") for d in (-ex, ex)]; L([(x - 2, ey), (x + 2, ey)], "dgrey", 1.5)
 
 
+def head_back(c, x=60, y=44, r=22):
+    """The same head seen from behind"""
+    sk, h, st = SK[c["skin"]], c["hair"], c["style"]
+    if st == "puffs": E(x - 23, y - 16, 12, 12, h); E(x + 23, y - 16, 12, 12, h)
+    E(x - r, y + 3, 4.5, 5.5, sk); E(x + r, y + 3, 4.5, 5.5, sk); B(x - 7, y + 14, 14, 14, sk, 4)
+    if st == "bald":
+        E(x, y, r, r * .98, sk); S(curve([(x - 23, y - 6), (x - 12, y - 2), (x, y - 1), (x + 12, y - 2), (x + 23, y - 6), (x + 20, y + 14), (x, y + 21), (x - 20, y + 14)]), "silver")
+    else:
+        low = 34 if st == "long" else 24 if st in ("bob", "curly") else 17
+        C([(x - 23, y - 4), (x - 22, y + low * .7), (x - 9, y + low), (x, y + low - 3), (x + 9, y + low), (x + 22, y + low * .7), (x + 23, y - 4), (x + 13, y - 23), (x, y - 26), (x - 13, y - 23)], h)
+        [LC([(x + d, y - 14), (x + d * 1.2, y - 2), (x + d, y + 9)], dark(h, .3), 1.3) for d in (-11, 0, 11)]
+    if st == "curly": [E(x + 21 * math.cos(a), y - 2 + 23 * math.sin(a), 10, 10, h) for a in [math.pi * i / 6 for i in range(12)]]; E(x, y, 20, 21, h, lw=0)
+    if st == "bun": E(x, y - 25, 12, 11, h); LC([(x - 9, y - 17), (x, y - 15), (x + 9, y - 17)], "coral", 3)
+    if st == "pony": C([(x - 5, y - 10), (x + 7, y - 10), (x + 11, y + 16), (x + 2, y + 32), (x - 7, y + 16)], h); L([(x - 6, y - 10), (x + 7, y - 10)], "yellow", 4)
+    if st == "cap": S(curve([(x - 24, y - 6), (x - 21, y - 22), (x, y - 32), (x + 21, y - 22), (x + 24, y - 6), (x, y - 3)]), c["hat"])
+    if st == "chef": B(x - 20, y - 32, 40, 13, "white", 3); [E(x + d, y - 39, 13, 11, "white") for d in (-13, 13, 0)]
+    if c.get("glasses"): L([(x - 25, y), (x - 19, y + 1)], "dgrey", 2); L([(x + 19, y + 1), (x + 25, y)], "dgrey", 2)
+
+
 def limb(p, col, w):
     """A tapered sleeve or trouser leg, inked like every other shape."""
     pts = curve(p, False); left, right = [], []
@@ -91,11 +110,13 @@ def person(c, pose, mood):
     S(curve([(60, 66), (74, 68), (80, 78), (78, 100), (79, 116), (60, 119), (41, 116), (42, 100), (40, 78), (46, 68)]), t)
     if c.get("stripe"): [L([(42, y), (78, y)], c["stripe"], 4, passes=1) for y in (84, 95, 106)]
     if c.get("dress") or c.get("skirt"): S(curve([(44, 98), (60, 100), (76, 98), (88, 132), (74, 138), (60, 136), (46, 138), (32, 132)]), c["leg"]); LC([(34, 130), (47, 135), (60, 133), (73, 135), (86, 130)], light(c["leg"], .6), 2)
-    if c.get("apron"):
+    if c.get("apron") and pose == "back":
+        L([(47, 70), (72, 92)], c["apron"], 3); L([(73, 70), (48, 92)], c["apron"], 3); L([(42, 94), (78, 94)], c["apron"], 4); S(leaf(60, 94, 13, 8, 200), c["apron"], lw=1); S(leaf(60, 94, 13, 8, -20), c["apron"], lw=1)
+    elif c.get("apron"):
         S(curve([(48, 80), (60, 82), (72, 80), (76, 100), (78, 124), (60, 128), (42, 124), (44, 100)]), c["apron"]); L([(48, 80), (52, 67)], c["apron"], 3); L([(72, 80), (68, 67)], c["apron"], 3); B(51, 104, 18, 12, light(c["apron"]), 3, lw=1.1); S(heart(60, 93, 4.5), "yellow", lw=.9)
     if c.get("bag"): LC([(46, 70), (64, 92), (78, 108)], c["bag"], 3); B(72, 104, 20, 16, c["bag"], 5)
     for a in arm: limb(a, t, 9); E(*a[-1], 5.4, 5.4, sk)
-    head(c, mood)
+    head_back(c) if pose == "back" else head(c, mood)
     if pose == "shop":
         with g.at(82, 96, .36): basket()
     if pose == "pay": B(98, 62, 16, 11, "purple", 2); L([(99, 66), (113, 66)], "yellow", 2.4)
@@ -122,7 +143,7 @@ def one(a):
     if c.get("toddler"):
         t = dict(skin=c["skin"], hair=c["hair"], style="bun" if c["toddler"] == 1 else "messy", top="yellow" if c["toddler"] == 1 else "red", leg="coral" if c["toddler"] == 1 else "navy", dress=c["toddler"] == 1)
         s.shadow(102, 163, 14, 3)
-        with s.at(102 - 60 * .46, 162 - 162 * .46, .46): person(t, "idle" if not pose.startswith("walk") else pose, mood if mood != "confused" else "idle")
+        with s.at(102 - 60 * .46, 162 - 162 * .46, .46): person(t, "idle" if not pose.startswith(("walk", "back")) else pose, mood if mood != "confused" else "idle")
         with s.at(48 - 60 * k, 162 - 162 * k + lift, k): person(c, pose, mood)
     else:
         if c.get("dog"): dog(80, 124)
@@ -135,7 +156,7 @@ if __name__ == "__main__":
     with Pool(6) as p: p.map(one, [(c, q) for c in CAST for q in POSES], 4)
     print(len(CAST) * len(POSES), "character images")
     if len(sys.argv) > 1:
-        im = Image.new("RGB", (16 * 100, 10 * 132), "#FFF6E1")
+        im = Image.new("RGB", (16 * 100, 11 * 132), "#FFF6E1")
         for i, c in enumerate(CAST):
             for j, q in enumerate(POSES):
                 a = Image.open(f"{OUT}/character_{c}_{q}.webp").resize((97, 132)); im.paste(a, (i * 100, j * 132), a)

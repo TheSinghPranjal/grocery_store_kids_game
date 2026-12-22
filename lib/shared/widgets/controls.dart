@@ -70,7 +70,7 @@ class SketchButton extends StatelessWidget {
       child: Opacity(
         opacity: off ? .55 : 1,
         child: CustomPaint(
-          painter: SketchPainter(color: off ? const Color(0xFFE8DFCF) : color, radius: 22, stroke: big ? 2.8 : 2.2, shadow: !off),
+          painter: SketchPainter.of(context, color: off ? Hue.disabled : color, radius: 22, stroke: big ? 2.8 : 2.2, shadow: !off),
           child: ConstrainedBox(
             constraints: BoxConstraints(minHeight: height ?? (big ? 66 : kTouch), minWidth: kTouch),
             child: Padding(
@@ -125,7 +125,7 @@ class SketchIconButton extends StatelessWidget {
           children: [
             Positioned.fill(
               child: CustomPaint(
-                painter: SketchPainter(color: color, radius: size * .34),
+                painter: SketchPainter.of(context, color: color, radius: size * .34),
               ),
             ),
             Center(child: Pic(Art.icon(icon), size: size * .66)),
@@ -153,7 +153,7 @@ class SketchCard extends StatelessWidget {
       fit: StackFit.passthrough,
       children: [
         CustomPaint(
-          painter: SketchPainter(color: selected ? Color.lerp(color, Hue.yellow, .35)! : color, radius: 16, stroke: selected ? 3.6 : 2),
+          painter: SketchPainter.of(context, color: selected ? Color.lerp(context.tone(color), context.tone(Hue.yellow), .35)! : color, radius: 16, stroke: selected ? 3.6 : 2),
           child: Padding(padding: padding, child: child),
         ),
         if (selected) Positioned(right: -5, top: -5, child: Pic(Art.icon('check'), size: 26)),
@@ -234,7 +234,7 @@ class SketchProgressBar extends StatelessWidget {
         children: [
           Positioned.fill(
             child: CustomPaint(
-              painter: SketchPainter(color: const Color(0xFFF0E4CC), radius: height, stroke: 1.6, shadow: false),
+              painter: SketchPainter.of(context, color: Hue.track, radius: height, stroke: 1.6, shadow: false),
             ),
           ),
           Positioned.fill(
@@ -247,7 +247,7 @@ class SketchProgressBar extends StatelessWidget {
                   widthFactor: value.clamp(0, 1).toDouble(),
                   heightFactor: 1,
                   child: DecoratedBox(
-                    decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(height)),
+                    decoration: BoxDecoration(color: context.tone(color), borderRadius: BorderRadius.circular(height)),
                   ),
                 ),
               ),
@@ -330,7 +330,7 @@ class SketchTabs extends StatelessWidget {
           onTap: () => onSelect(t.id),
           selected: on,
           child: CustomPaint(
-            painter: SketchPainter(color: on ? Hue.yellow : Hue.card, radius: 16, stroke: on ? 3 : 1.8),
+            painter: SketchPainter.of(context, color: on ? Hue.yellow : Hue.card, radius: 16, stroke: on ? 3 : 1.8),
             child: SizedBox(
               height: 48,
               child: Padding(

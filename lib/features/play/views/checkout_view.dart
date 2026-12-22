@@ -127,7 +127,7 @@ class CheckoutView extends ConsumerWidget {
     return SizedBox(
       height: 140,
       child: SketchPanel(
-        color: const Color(0xFFE9C08D),
+        color: Hue.counter,
         padding: const EdgeInsets.fromLTRB(10, 8, 10, 6),
         child: s.stage == CheckoutStage.change
             ? Row(
@@ -218,7 +218,9 @@ class Money extends StatelessWidget {
       alignment: Alignment.center,
       children: [
         Pic(Art.prop(value < 10 ? 'coin_$value' : 'note_$value'), width: value < 10 ? size : size * 1.5, height: size),
-        Text('$value', style: Txt.title.copyWith(fontSize: size * .4)),
+        OnPicture(
+          child: Text('$value', style: Txt.title.copyWith(fontSize: size * .4)),
+        ),
       ],
     ),
   );
@@ -243,7 +245,7 @@ class TillPanel extends StatelessWidget {
               Expanded(child: Text(done ? tr('Receipt') : tr('Till'), style: Txt.heading)),
             ],
           ),
-          const Divider(color: Hue.soft, height: 10),
+          Divider(color: context.tone(Hue.soft), height: 10),
           Expanded(
             child: ListView(
               padding: EdgeInsets.zero,
@@ -265,7 +267,7 @@ class TillPanel extends StatelessWidget {
               ],
             ),
           ),
-          const Divider(color: Hue.soft, height: 10),
+          Divider(color: context.tone(Hue.soft), height: 10),
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
