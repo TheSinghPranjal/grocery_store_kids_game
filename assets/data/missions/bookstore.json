@@ -1,0 +1,517 @@
+[
+ {
+  "id": "bookstore_01",
+  "title": "Open the Bookshop",
+  "description": "Shh... stories are waiting.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 1,
+  "requiredLevel": 6,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bookstore",
+    "customer": "child_girl",
+    "items": [
+     {
+      "product": "story_book",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 47,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_02",
+  "title": "Back to School",
+  "description": "Pencils, rubbers and rulers.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 2,
+  "requiredLevel": 6,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bookstore",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "pencil",
+      "qty": 2
+     },
+     {
+      "product": "eraser",
+      "qty": 1
+     },
+     {
+      "product": "ruler",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 47,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_03",
+  "title": "Shelve the Books",
+  "description": "Books, pens and bags each have a place.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 3,
+  "requiredLevel": 6,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "bookstore",
+    "items": [
+     {
+      "product": "story_book",
+      "qty": 1
+     },
+     {
+      "product": "pencil",
+      "qty": 1
+     },
+     {
+      "product": "notebook",
+      "qty": 1
+     },
+     {
+      "product": "school_bag",
+      "qty": 1
+     },
+     {
+      "product": "paint_set",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 47,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_04",
+  "title": "Create a School Supply Kit",
+  "description": "Everything for the first day.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 4,
+  "requiredLevel": 6,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "bookstore",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "notebook",
+      "qty": 2
+     },
+     {
+      "product": "pencil",
+      "qty": 2
+     },
+     {
+      "product": "eraser",
+      "qty": 1
+     }
+    ],
+    "container": "kit_bag",
+    "bow": "blue",
+    "label": "star",
+    "customer": "parent"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 47,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_05",
+  "title": "Little Artist's Kit",
+  "description": "Colours in a bag.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 5,
+  "requiredLevel": 6,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "bookstore",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "crayons",
+      "qty": 1
+     },
+     {
+      "product": "paint_set",
+      "qty": 1
+     },
+     {
+      "product": "paintbrush",
+      "qty": 2
+     }
+    ],
+    "container": "kit_bag",
+    "bow": "yellow",
+    "label": "heart",
+    "customer": "toy_kid"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 47,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_06",
+  "title": "Paper Delivery",
+  "description": "Careful, paper is heavy.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 6,
+  "requiredLevel": 7,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "bookstore",
+    "items": [
+     {
+      "product": "craft_paper",
+      "qty": 2
+     },
+     {
+      "product": "glue_stick",
+      "qty": 2
+     },
+     {
+      "product": "animal_book",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "restock",
+    "store": "bookstore",
+    "items": [
+     {
+      "product": "craft_paper",
+      "qty": 3
+     },
+     {
+      "product": "notebook",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_07",
+  "title": "Story Time",
+  "description": "Books for grandchildren.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 7,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bookstore",
+    "customer": "elder_woman",
+    "items": [
+     {
+      "product": "story_book",
+      "qty": 1
+     },
+     {
+      "product": "animal_book",
+      "qty": 1
+     },
+     {
+      "product": "colouring_book",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_08",
+  "title": "Craft Afternoon",
+  "description": "Snip, glue, sparkle.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 8,
+  "requiredLevel": 7,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "bookstore",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "craft_paper",
+      "qty": 2
+     },
+     {
+      "product": "scissors",
+      "qty": 1
+     },
+     {
+      "product": "glue_stick",
+      "qty": 1
+     },
+     {
+      "product": "stickers",
+      "qty": 1
+     }
+    ],
+    "container": "kit_bag",
+    "bow": "green",
+    "label": "smile",
+    "customer": "child_girl"
+   },
+   {
+    "type": "clean",
+    "store": "bookstore",
+    "count": 5
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_09",
+  "title": "Teacher's Big Order",
+  "description": "A whole classroom of supplies.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 9,
+  "requiredLevel": 7,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bookstore",
+    "customer": "adult_man",
+    "items": [
+     {
+      "product": "pencil_case",
+      "qty": 2
+     },
+     {
+      "product": "markers",
+      "qty": 2
+     },
+     {
+      "product": "sketch_pad",
+      "qty": 2
+     },
+     {
+      "product": "ruler",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bookstore_10",
+  "title": "World Explorer",
+  "description": "Globes, oceans and outer space.",
+  "store": "bookstore",
+  "group": "bookstore",
+  "order": 10,
+  "requiredLevel": 9,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bookstore",
+    "customer": "family_dad",
+    "items": [
+     {
+      "product": "globe",
+      "qty": 1
+     },
+     {
+      "product": "ocean_book",
+      "qty": 1
+     },
+     {
+      "product": "space_book",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   },
+   {
+    "type": "pack",
+    "store": "bookstore",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "space_book",
+      "qty": 1
+     },
+     {
+      "product": "markers",
+      "qty": 1
+     },
+     {
+      "product": "notebook",
+      "qty": 1
+     }
+    ],
+    "container": "kit_bag",
+    "bow": "red",
+    "label": "star",
+    "customer": "child_boy"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 63,
+   "xp": 50
+  }
+ }
+]

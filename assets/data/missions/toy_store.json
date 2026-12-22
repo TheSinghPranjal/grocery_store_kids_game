@@ -1,0 +1,545 @@
+[
+ {
+  "id": "toy_store_01",
+  "title": "Open the Toy Shop",
+  "description": "The bell rings, the toys are ready!",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 1,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "toy_store",
+    "customer": "toy_kid",
+    "items": [
+     {
+      "product": "teddy_bear",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_02",
+  "title": "Find a Birthday Present",
+  "description": "Something with wheels, please.",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 2,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "toy_store",
+    "customer": "parent",
+    "items": [
+     {
+      "product": "toy_car",
+      "qty": 1
+     },
+     {
+      "product": "building_blocks",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_03",
+  "title": "Toy Testing Table",
+  "description": "Try each toy and see what it does.",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 3,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "demo",
+    "store": "toy_store",
+    "items": [
+     {
+      "product": "toy_train",
+      "qty": 1
+     },
+     {
+      "product": "rubber_duck",
+      "qty": 1
+     },
+     {
+      "product": "toy_car",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_04",
+  "title": "Wrap a Birthday Gift",
+  "description": "Box, paper, bow. Perfect!",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 4,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "toy_store",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "bunny_plush",
+      "qty": 1
+     }
+    ],
+    "container": "box_coral",
+    "bow": "yellow",
+    "label": "star",
+    "customer": "child_girl"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_05",
+  "title": "Sort the Toy Shelves",
+  "description": "Cuddly, bouncy or clever?",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 5,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "toy_store",
+    "items": [
+     {
+      "product": "teddy_bear",
+      "qty": 1
+     },
+     {
+      "product": "football",
+      "qty": 1
+     },
+     {
+      "product": "puzzle",
+      "qty": 1
+     },
+     {
+      "product": "toy_dino",
+      "qty": 1
+     },
+     {
+      "product": "toy_train",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_06",
+  "title": "Wrap Three Customer Gifts",
+  "description": "A very busy wrapping table.",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 6,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "toy_store",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "toy_dino",
+      "qty": 1
+     }
+    ],
+    "container": "box_blue",
+    "bow": "red",
+    "label": "heart",
+    "customer": "child_boy"
+   },
+   {
+    "type": "pack",
+    "store": "toy_store",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "puzzle",
+      "qty": 1
+     }
+    ],
+    "container": "box_yellow",
+    "bow": "purple",
+    "label": "star",
+    "customer": "parent"
+   },
+   {
+    "type": "pack",
+    "store": "toy_store",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "football",
+      "qty": 1
+     }
+    ],
+    "container": "box_teal",
+    "bow": "yellow",
+    "label": "smile",
+    "customer": "family_dad"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 65,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_07",
+  "title": "The Toy Truck",
+  "description": "New toys have arrived.",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 7,
+  "requiredLevel": 6,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "toy_store",
+    "items": [
+     {
+      "product": "kite",
+      "qty": 2
+     },
+     {
+      "product": "drum",
+      "qty": 2
+     },
+     {
+      "product": "rag_doll",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "restock",
+    "store": "toy_store",
+    "items": [
+     {
+      "product": "kite",
+      "qty": 3
+     },
+     {
+      "product": "rag_doll",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 57,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_08",
+  "title": "Little Music Band",
+  "description": "Drums, xylophones and lots of noise!",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 8,
+  "requiredLevel": 6,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "demo",
+    "store": "toy_store",
+    "items": [
+     {
+      "product": "drum",
+      "qty": 1
+     },
+     {
+      "product": "xylophone",
+      "qty": 1
+     },
+     {
+      "product": "toy_plane",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "toy_store",
+    "customer": "toy_kid",
+    "items": [
+     {
+      "product": "drum",
+      "qty": 1
+     },
+     {
+      "product": "xylophone",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 57,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_09",
+  "title": "Rocket Club",
+  "description": "Three friends love space.",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 9,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "toy_store",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "toy_rocket",
+      "qty": 1
+     },
+     {
+      "product": "spinning_top",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   },
+   {
+    "type": "serve",
+    "store": "toy_store",
+    "customer": "child_girl",
+    "items": [
+     {
+      "product": "toy_rocket",
+      "qty": 1
+     },
+     {
+      "product": "abacus",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "toy_store_10",
+  "title": "Toy Shop Hero",
+  "description": "Presents for the whole class.",
+  "store": "toy_store",
+  "group": "toy_store",
+  "order": 10,
+  "requiredLevel": 8,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "toy_store",
+    "customer": "adult_woman",
+    "items": [
+     {
+      "product": "board_game",
+      "qty": 1
+     },
+     {
+      "product": "robot",
+      "qty": 1
+     },
+     {
+      "product": "beach_ball",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "pack",
+    "store": "toy_store",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "robot",
+      "qty": 1
+     },
+     {
+      "product": "toy_rocket",
+      "qty": 1
+     }
+    ],
+    "container": "box_purple",
+    "bow": "green",
+    "label": "star",
+    "customer": "adult_woman"
+   },
+   {
+    "type": "demo",
+    "store": "toy_store",
+    "items": [
+     {
+      "product": "robot",
+      "qty": 1
+     },
+     {
+      "product": "trumpet",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 71,
+   "xp": 50
+  }
+ }
+]

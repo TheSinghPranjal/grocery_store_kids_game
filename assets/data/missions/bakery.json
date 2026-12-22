@@ -1,0 +1,618 @@
+[
+ {
+  "id": "bakery_01",
+  "title": "Open the Bakery",
+  "description": "Mmm, what is that smell?",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 1,
+  "requiredLevel": 4,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bakery",
+    "customer": "child_girl",
+    "items": [
+     {
+      "product": "choc_cookie",
+      "qty": 1
+     },
+     {
+      "product": "croissant",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 43,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_02",
+  "title": "Fresh from the Oven",
+  "description": "Fill the counter with warm bread.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 2,
+  "requiredLevel": 4,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "bakery",
+    "items": [
+     {
+      "product": "country_loaf",
+      "qty": 3
+     },
+     {
+      "product": "braided_bread",
+      "qty": 2
+     },
+     {
+      "product": "croissant",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 43,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_03",
+  "title": "Your First Cake",
+  "description": "Follow the picture and decorate.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 3,
+  "requiredLevel": 4,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "cake",
+    "store": "bakery",
+    "base": "vanilla",
+    "icing": "pink",
+    "toppings": [
+     {
+      "id": "strawberry",
+      "qty": 3
+     }
+    ],
+    "customer": "child_boy"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 43,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_04",
+  "title": "Pack a Treat Box",
+  "description": "Four treats, one pretty box.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 4,
+  "requiredLevel": 4,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "bakery",
+    "theme": "bakery",
+    "items": [
+     {
+      "product": "pink_donut",
+      "qty": 2
+     },
+     {
+      "product": "choc_cookie",
+      "qty": 2
+     }
+    ],
+    "container": "bakery_box",
+    "bow": "red",
+    "label": "heart",
+    "customer": "adult_woman"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 43,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_05",
+  "title": "Tidy the Sweet Counter",
+  "description": "Cookies with cookies, cakes with cakes.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 5,
+  "requiredLevel": 4,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "bakery",
+    "items": [
+     {
+      "product": "choc_cookie",
+      "qty": 1
+     },
+     {
+      "product": "pink_cupcake",
+      "qty": 1
+     },
+     {
+      "product": "croissant",
+      "qty": 1
+     },
+     {
+      "product": "pink_donut",
+      "qty": 1
+     },
+     {
+      "product": "country_loaf",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 43,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_06",
+  "title": "Breakfast for the Office",
+  "description": "Pastries for a busy team.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 6,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bakery",
+    "customer": "delivery",
+    "items": [
+     {
+      "product": "croissant",
+      "qty": 2
+     },
+     {
+      "product": "choc_pastry",
+      "qty": 2
+     },
+     {
+      "product": "fruit_danish",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_07",
+  "title": "A Chocolate Dream",
+  "description": "Cocoa cake with stars on top.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 7,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "cake",
+    "store": "bakery",
+    "base": "cocoa",
+    "icing": "white",
+    "toppings": [
+     {
+      "id": "star",
+      "qty": 4
+     }
+    ],
+    "customer": "elder_woman"
+   },
+   {
+    "type": "serve",
+    "store": "bakery",
+    "customer": "elder_woman",
+    "items": [
+     {
+      "product": "choc_donut",
+      "qty": 2
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_08",
+  "title": "Muffin Morning",
+  "description": "Muffins for the whole family.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 8,
+  "requiredLevel": 5,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "bakery",
+    "items": [
+     {
+      "product": "muffin",
+      "qty": 2
+     },
+     {
+      "product": "cinnamon_swirl",
+      "qty": 2
+     },
+     {
+      "product": "choc_donut",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "bakery",
+    "customer": "family_dad",
+    "items": [
+     {
+      "product": "muffin",
+      "qty": 3
+     },
+     {
+      "product": "cinnamon_swirl",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_09",
+  "title": "Gingerbread Friends",
+  "description": "A box full of smiles.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 9,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "bakery",
+    "theme": "bakery",
+    "items": [
+     {
+      "product": "ginger_person",
+      "qty": 3
+     },
+     {
+      "product": "muffin",
+      "qty": 1
+     }
+    ],
+    "container": "bakery_box",
+    "bow": "green",
+    "label": "smile",
+    "customer": "parent"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_10",
+  "title": "Birthday Surprise",
+  "description": "Six candles, please!",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 10,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "cake",
+    "store": "bakery",
+    "base": "berry",
+    "icing": "lemon",
+    "toppings": [
+     {
+      "id": "candle",
+      "qty": 6
+     }
+    ],
+    "customer": "toy_kid"
+   },
+   {
+    "type": "pack",
+    "store": "bakery",
+    "theme": "bakery",
+    "items": [
+     {
+      "product": "pink_cupcake",
+      "qty": 3
+     }
+    ],
+    "container": "bakery_box",
+    "bow": "blue",
+    "label": "star",
+    "customer": "toy_kid"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_11",
+  "title": "Macaron Magic",
+  "description": "Little biscuits, big colours.",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 11,
+  "requiredLevel": 6,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "bakery",
+    "customer": "fashion",
+    "items": [
+     {
+      "product": "macarons",
+      "qty": 2
+     },
+     {
+      "product": "eclair",
+      "qty": 1
+     },
+     {
+      "product": "truffles",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "restock",
+    "store": "bakery",
+    "items": [
+     {
+      "product": "macarons",
+      "qty": 3
+     },
+     {
+      "product": "swirl_lolly",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 57,
+   "xp": 50
+  }
+ },
+ {
+  "id": "bakery_12",
+  "title": "Master Baker",
+  "description": "Cake, box and a line at the door!",
+  "store": "bakery",
+  "group": "bakery",
+  "order": 12,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "cake",
+    "store": "bakery",
+    "base": "cocoa",
+    "icing": "mint",
+    "toppings": [
+     {
+      "id": "cherry",
+      "qty": 3
+     },
+     {
+      "id": "flower",
+      "qty": 2
+     }
+    ],
+    "customer": "baker"
+   },
+   {
+    "type": "pack",
+    "store": "bakery",
+    "theme": "bakery",
+    "items": [
+     {
+      "product": "cocoa_cake",
+      "qty": 1
+     },
+     {
+      "product": "macarons",
+      "qty": 2
+     }
+    ],
+    "container": "bakery_box",
+    "bow": "purple",
+    "label": "heart",
+    "customer": "baker"
+   },
+   {
+    "type": "serve",
+    "store": "bakery",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "cherry_pie",
+      "qty": 1
+     },
+     {
+      "product": "braided_bread",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 69,
+   "xp": 50
+  }
+ }
+]

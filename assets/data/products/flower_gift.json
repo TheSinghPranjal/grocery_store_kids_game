@@ -1,0 +1,423 @@
+[
+ {
+  "id": "red_rose",
+  "name": "Red Rose",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_red_rose.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_red_rose.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001599638",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "pink_rose",
+  "name": "Pink Rose",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_pink_rose.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_pink_rose.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001607557",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "sunflower",
+  "name": "Sunflower",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_sunflower.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_sunflower.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001615476",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "red_tulip",
+  "name": "Red Tulip",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_red_tulip.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_red_tulip.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001623395",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "yellow_tulip",
+  "name": "Yellow Tulip",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_yellow_tulip.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_yellow_tulip.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001631314",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "daisy",
+  "name": "Daisy",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_daisy.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_daisy.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 8,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001639233",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "lavender",
+  "name": "Lavender",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_lavender.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_lavender.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 8,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001647152",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "lily",
+  "name": "White Lily",
+  "categoryId": "fg_flowers",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_lily.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_lily.webp",
+  "basePrice": 4,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 60,
+  "barcode": "2001655071",
+  "shelfType": "flower_stand",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Picked with morning dew.",
+  "rarity": "common",
+  "tags": [
+   "flower"
+  ]
+ },
+ {
+  "id": "mixed_bouquet",
+  "name": "Mixed Bouquet",
+  "categoryId": "fg_plants",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_mixed_bouquet.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_mixed_bouquet.webp",
+  "basePrice": 10,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 500,
+  "barcode": "2001662990",
+  "shelfType": "flower_stand",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "A little garden to go.",
+  "rarity": "special",
+  "tags": [
+   "flower",
+   "gift"
+  ]
+ },
+ {
+  "id": "cactus",
+  "name": "Little Cactus",
+  "categoryId": "fg_plants",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_cactus.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_cactus.webp",
+  "basePrice": 6,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 500,
+  "barcode": "2001670909",
+  "shelfType": "flower_stand",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "A little garden to go.",
+  "rarity": "common",
+  "tags": [
+   "plant"
+  ]
+ },
+ {
+  "id": "leafy_plant",
+  "name": "Leafy Plant",
+  "categoryId": "fg_plants",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_leafy_plant.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_leafy_plant.webp",
+  "basePrice": 7,
+  "unlockedAtLevel": 8,
+  "stockCapacity": 10,
+  "weight": 500,
+  "barcode": "2001678828",
+  "shelfType": "flower_stand",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "A little garden to go.",
+  "rarity": "common",
+  "tags": [
+   "plant"
+  ]
+ },
+ {
+  "id": "gift_box",
+  "name": "Gift Box",
+  "categoryId": "fg_gifts",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_gift_box.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_gift_box.webp",
+  "basePrice": 5,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2001686747",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Someone will love this.",
+  "rarity": "common",
+  "tags": [
+   "gift"
+  ]
+ },
+ {
+  "id": "gift_bag",
+  "name": "Gift Bag",
+  "categoryId": "fg_gifts",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_gift_bag.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_gift_bag.webp",
+  "basePrice": 4,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2001694666",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Someone will love this.",
+  "rarity": "common",
+  "tags": [
+   "gift"
+  ]
+ },
+ {
+  "id": "snow_globe",
+  "name": "Snow Globe",
+  "categoryId": "fg_gifts",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_snow_globe.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_snow_globe.webp",
+  "basePrice": 9,
+  "unlockedAtLevel": 8,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2001702585",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Someone will love this.",
+  "rarity": "common",
+  "tags": [
+   "gift"
+  ]
+ },
+ {
+  "id": "flower_vase",
+  "name": "Painted Vase",
+  "categoryId": "fg_gifts",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_flower_vase.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_flower_vase.webp",
+  "basePrice": 8,
+  "unlockedAtLevel": 8,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2001710504",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Someone will love this.",
+  "rarity": "common",
+  "tags": [
+   "gift"
+  ]
+ },
+ {
+  "id": "heart_card",
+  "name": "Heart Card",
+  "categoryId": "fg_cards",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_heart_card.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_heart_card.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 20,
+  "barcode": "2001718423",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "The finishing touch.",
+  "rarity": "common",
+  "tags": [
+   "card"
+  ]
+ },
+ {
+  "id": "sunny_card",
+  "name": "Sunny Card",
+  "categoryId": "fg_cards",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_sunny_card.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_sunny_card.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 20,
+  "barcode": "2001726342",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "The finishing touch.",
+  "rarity": "common",
+  "tags": [
+   "card"
+  ]
+ },
+ {
+  "id": "red_ribbon",
+  "name": "Red Ribbon",
+  "categoryId": "fg_cards",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_red_ribbon.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_red_ribbon.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 7,
+  "stockCapacity": 10,
+  "weight": 20,
+  "barcode": "2001734261",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "The finishing touch.",
+  "rarity": "common",
+  "tags": [
+   "wrap"
+  ]
+ },
+ {
+  "id": "blue_ribbon",
+  "name": "Blue Ribbon",
+  "categoryId": "fg_cards",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_blue_ribbon.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_blue_ribbon.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 8,
+  "stockCapacity": 10,
+  "weight": 20,
+  "barcode": "2001742180",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "The finishing touch.",
+  "rarity": "common",
+  "tags": [
+   "wrap"
+  ]
+ },
+ {
+  "id": "pink_balloon",
+  "name": "Pink Balloon",
+  "categoryId": "fg_cards",
+  "storeType": "flower_gift",
+  "imageAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_pink_balloon.webp",
+  "iconAsset": "assets/art/products/flowers_gifts/product_flowers_gifts_pink_balloon.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 8,
+  "stockCapacity": 10,
+  "weight": 20,
+  "barcode": "2001750099",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "The finishing touch.",
+  "rarity": "common",
+  "tags": [
+   "party"
+  ]
+ }
+]

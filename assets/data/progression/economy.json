@@ -1,0 +1,77 @@
+{
+ "startCoins": 60,
+ "level": {
+  "base": 90,
+  "growth": 12,
+  "max": 20
+ },
+ "replayCoinPercent": 40,
+ "deliveryPercent": 50,
+ "freePlayBonus": 5,
+ "checkoutBonusPercent": 10,
+ "upgrades": [
+  {
+   "id": "shelves",
+   "name": "Bigger Shelves",
+   "description": "Each product gets 2 more spaces on the shelf.",
+   "icon": "shelf",
+   "baseCost": 80,
+   "maxLevel": 3
+  },
+  {
+   "id": "storage",
+   "name": "Roomy Stock Room",
+   "description": "Keep 10 more of each product in the warehouse.",
+   "icon": "inventory",
+   "baseCost": 70,
+   "maxLevel": 3
+  },
+  {
+   "id": "checkout",
+   "name": "Faster Till",
+   "description": "Customers pay 10% extra as a thank-you.",
+   "icon": "scan",
+   "baseCost": 120,
+   "maxLevel": 3
+  },
+  {
+   "id": "trolley",
+   "name": "Larger Trolley",
+   "description": "Carry 6 more items in the trolley.",
+   "icon": "cart",
+   "baseCost": 60,
+   "maxLevel": 3
+  },
+  {
+   "id": "size",
+   "name": "Expand the Shop",
+   "description": "Add space for one more decoration and one more visitor.",
+   "icon": "expand",
+   "baseCost": 150,
+   "maxLevel": 3
+  }
+ ],
+ "staff": [
+  {
+   "id": "greeter",
+   "name": "Greeter",
+   "description": "Says hello and gives one free hint in every task.",
+   "character": "assistant",
+   "cost": 200
+  },
+  {
+   "id": "stocker",
+   "name": "Shelf Helper",
+   "description": "Refills shelves from the stock room after every task.",
+   "character": "shopkeeper_leo",
+   "cost": 260
+  },
+  {
+   "id": "bagger",
+   "name": "Bag Helper",
+   "description": "Packs the shopping bags at the till.",
+   "character": "assistant",
+   "cost": 220
+  }
+ ]
+}

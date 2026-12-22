@@ -1,0 +1,218 @@
+[
+ {
+  "id": "first_sale",
+  "name": "First Sale",
+  "description": "Serve 1 customer",
+  "counter": "customers",
+  "target": 1,
+  "coins": 20,
+  "badge": "bronze"
+ },
+ {
+  "id": "friendly_face",
+  "name": "Friendly Face",
+  "description": "Serve 10 customers",
+  "counter": "customers",
+  "target": 10,
+  "coins": 50,
+  "badge": "silver"
+ },
+ {
+  "id": "town_favourite",
+  "name": "Town Favourite",
+  "description": "Serve 50 customers",
+  "counter": "customers",
+  "target": 50,
+  "coins": 150,
+  "badge": "gold"
+ },
+ {
+  "id": "beep",
+  "name": "Beep Beep",
+  "description": "Scan 25 items",
+  "counter": "scanned",
+  "target": 25,
+  "coins": 30,
+  "badge": "bronze"
+ },
+ {
+  "id": "scan_star",
+  "name": "Scanner Star",
+  "description": "Scan 200 items",
+  "counter": "scanned",
+  "target": 200,
+  "coins": 120,
+  "badge": "gold"
+ },
+ {
+  "id": "stacker",
+  "name": "Shelf Stacker",
+  "description": "Place 30 items on shelves",
+  "counter": "restocked",
+  "target": 30,
+  "coins": 40,
+  "badge": "bronze"
+ },
+ {
+  "id": "stock_hero",
+  "name": "Stock Hero",
+  "description": "Place 150 items on shelves",
+  "counter": "restocked",
+  "target": 150,
+  "coins": 120,
+  "badge": "gold"
+ },
+ {
+  "id": "unboxer",
+  "name": "Box Opener",
+  "description": "Sort 20 delivery items",
+  "counter": "sorted",
+  "target": 20,
+  "coins": 40,
+  "badge": "bronze"
+ },
+ {
+  "id": "sorter",
+  "name": "Super Sorter",
+  "description": "Sort 100 items",
+  "counter": "sorted",
+  "target": 100,
+  "coins": 100,
+  "badge": "silver"
+ },
+ {
+  "id": "weigher",
+  "name": "On the Scale",
+  "description": "Weigh 10 things",
+  "counter": "weighed",
+  "target": 10,
+  "coins": 50,
+  "badge": "silver"
+ },
+ {
+  "id": "cleaner",
+  "name": "Squeaky Clean",
+  "description": "Wipe 30 spots",
+  "counter": "cleaned",
+  "target": 30,
+  "coins": 50,
+  "badge": "silver"
+ },
+ {
+  "id": "wrapper",
+  "name": "Wrap Star",
+  "description": "Pack 10 boxes or bouquets",
+  "counter": "packed",
+  "target": 10,
+  "coins": 60,
+  "badge": "silver"
+ },
+ {
+  "id": "cake_artist",
+  "name": "Cake Artist",
+  "description": "Decorate 5 cakes",
+  "counter": "cakes",
+  "target": 5,
+  "coins": 60,
+  "badge": "silver"
+ },
+ {
+  "id": "stylist",
+  "name": "Stylist",
+  "description": "Create 5 outfits",
+  "counter": "outfits",
+  "target": 5,
+  "coins": 60,
+  "badge": "silver"
+ },
+ {
+  "id": "folder",
+  "name": "Perfect Fold",
+  "description": "Fold 10 clothes",
+  "counter": "folded",
+  "target": 10,
+  "coins": 40,
+  "badge": "bronze"
+ },
+ {
+  "id": "tester",
+  "name": "Gadget Tester",
+  "description": "Test 10 toys or gadgets",
+  "counter": "tested",
+  "target": 10,
+  "coins": 40,
+  "badge": "bronze"
+ },
+ {
+  "id": "missions_10",
+  "name": "On a Roll",
+  "description": "Finish 10 missions",
+  "counter": "missions",
+  "target": 10,
+  "coins": 60,
+  "badge": "bronze"
+ },
+ {
+  "id": "missions_50",
+  "name": "Big Dreamer",
+  "description": "Finish 50 missions",
+  "counter": "missions",
+  "target": 50,
+  "coins": 200,
+  "badge": "silver"
+ },
+ {
+  "id": "missions_120",
+  "name": "Retail Legend",
+  "description": "Finish all 120 missions",
+  "counter": "missions",
+  "target": 120,
+  "coins": 500,
+  "badge": "gold"
+ },
+ {
+  "id": "perfect_10",
+  "name": "Triple Star",
+  "description": "Get 3 stars on 10 missions",
+  "counter": "perfect",
+  "target": 10,
+  "coins": 80,
+  "badge": "silver"
+ },
+ {
+  "id": "two_shops",
+  "name": "Two Shops",
+  "description": "Own 2 shops",
+  "counter": "stores",
+  "target": 2,
+  "coins": 50,
+  "badge": "bronze"
+ },
+ {
+  "id": "five_shops",
+  "name": "Shop Street",
+  "description": "Own 5 shops",
+  "counter": "stores",
+  "target": 5,
+  "coins": 150,
+  "badge": "silver"
+ },
+ {
+  "id": "ten_shops",
+  "name": "Whole District",
+  "description": "Own all 10 shops",
+  "counter": "stores",
+  "target": 10,
+  "coins": 400,
+  "badge": "gold"
+ },
+ {
+  "id": "decorator",
+  "name": "Decorator",
+  "description": "Buy 5 decorations",
+  "counter": "decor",
+  "target": 5,
+  "coins": 60,
+  "badge": "bronze"
+ }
+]

@@ -1,0 +1,553 @@
+[
+ {
+  "id": "fashion_01",
+  "title": "Open the Fashion Shop",
+  "description": "Mirror, mirror, ready!",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 1,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "fashion",
+    "customer": "fashion",
+    "items": [
+     {
+      "product": "star_tee",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_02",
+  "title": "Organise the Clothing Rack",
+  "description": "Tops here, shoes there.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 2,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "fashion",
+    "items": [
+     {
+      "product": "star_tee",
+      "qty": 1
+     },
+     {
+      "product": "blue_jeans",
+      "qty": 1
+     },
+     {
+      "product": "yellow_dress",
+      "qty": 1
+     },
+     {
+      "product": "red_trainers",
+      "qty": 1
+     },
+     {
+      "product": "sun_hat",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_03",
+  "title": "Match the Requested Outfit",
+  "description": "Pick the clothes in the picture.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 3,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "outfit",
+    "store": "fashion",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "star_tee",
+      "qty": 1
+     },
+     {
+      "product": "red_shorts",
+      "qty": 1
+     },
+     {
+      "product": "blue_cap",
+      "qty": 1
+     }
+    ],
+    "size": "S"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_04",
+  "title": "Fold It Neatly",
+  "description": "Fold, fold, pat.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 4,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "fold",
+    "store": "fashion",
+    "items": [
+     {
+      "product": "star_tee",
+      "qty": 1
+     },
+     {
+      "product": "blue_jeans",
+      "qty": 1
+     },
+     {
+      "product": "stripy_tee",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_05",
+  "title": "Rainy Day Look",
+  "description": "Splashing in style.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 5,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "outfit",
+    "store": "fashion",
+    "customer": "toy_kid",
+    "items": [
+     {
+      "product": "stripy_tee",
+      "qty": 1
+     },
+     {
+      "product": "blue_jeans",
+      "qty": 1
+     },
+     {
+      "product": "yellow_boots",
+      "qty": 1
+     }
+    ],
+    "size": "S"
+   },
+   {
+    "type": "serve",
+    "store": "fashion",
+    "customer": "toy_kid",
+    "items": [
+     {
+      "product": "yellow_boots",
+      "qty": 1
+     },
+     {
+      "product": "cosy_socks",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 61,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_06",
+  "title": "Summer Holiday",
+  "description": "Hats, shorts and sunglasses.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 6,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "fashion",
+    "customer": "adult_man",
+    "items": [
+     {
+      "product": "red_shorts",
+      "qty": 2
+     },
+     {
+      "product": "sunglasses",
+      "qty": 1
+     },
+     {
+      "product": "sun_hat",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_07",
+  "title": "Party Time",
+  "description": "Something that twirls.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 7,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "outfit",
+    "store": "fashion",
+    "customer": "adult_woman",
+    "items": [
+     {
+      "product": "yellow_dress",
+      "qty": 1
+     },
+     {
+      "product": "red_trainers",
+      "qty": 1
+     },
+     {
+      "product": "sun_hat",
+      "qty": 1
+     }
+    ],
+    "size": "M"
+   },
+   {
+    "type": "pack",
+    "store": "fashion",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "handbag",
+      "qty": 1
+     }
+    ],
+    "container": "box_pink",
+    "bow": "purple",
+    "label": "heart",
+    "customer": "adult_woman"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 61,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_08",
+  "title": "Warm and Woolly",
+  "description": "Winter is coming.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 8,
+  "requiredLevel": 9,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "fashion",
+    "items": [
+     {
+      "product": "heart_jumper",
+      "qty": 2
+     },
+     {
+      "product": "scarf",
+      "qty": 2
+     },
+     {
+      "product": "bobble_hat",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "fold",
+    "store": "fashion",
+    "items": [
+     {
+      "product": "heart_jumper",
+      "qty": 1
+     },
+     {
+      "product": "green_trousers",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 63,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_09",
+  "title": "Window Display",
+  "description": "Dress the mannequin for the window.",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 9,
+  "requiredLevel": 9,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "outfit",
+    "store": "fashion",
+    "customer": "mannequin",
+    "items": [
+     {
+      "product": "flower_dress",
+      "qty": 1
+     },
+     {
+      "product": "sandals",
+      "qty": 1
+     },
+     {
+      "product": "sun_hat",
+      "qty": 1
+     }
+    ],
+    "size": "M"
+   },
+   {
+    "type": "serve",
+    "store": "fashion",
+    "customer": "fashion",
+    "items": [
+     {
+      "product": "flower_dress",
+      "qty": 1
+     },
+     {
+      "product": "sandals",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 63,
+   "xp": 50
+  }
+ },
+ {
+  "id": "fashion_10",
+  "title": "Style Superstar",
+  "description": "Everyone wants your advice!",
+  "store": "fashion",
+  "group": "fashion",
+  "order": 10,
+  "requiredLevel": 9,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "outfit",
+    "store": "fashion",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "blue_shirt",
+      "qty": 1
+     },
+     {
+      "product": "green_trousers",
+      "qty": 1
+     },
+     {
+      "product": "bobble_hat",
+      "qty": 1
+     }
+    ],
+    "size": "L"
+   },
+   {
+    "type": "outfit",
+    "store": "fashion",
+    "customer": "parent",
+    "items": [
+     {
+      "product": "heart_jumper",
+      "qty": 1
+     },
+     {
+      "product": "pink_skirt",
+      "qty": 1
+     },
+     {
+      "product": "sandals",
+      "qty": 1
+     }
+    ],
+    "size": "M"
+   },
+   {
+    "type": "serve",
+    "store": "fashion",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "wrist_watch",
+      "qty": 1
+     },
+     {
+      "product": "scarf",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 73,
+   "xp": 50
+  }
+ }
+]

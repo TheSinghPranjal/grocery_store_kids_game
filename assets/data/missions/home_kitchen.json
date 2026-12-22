@@ -1,0 +1,545 @@
+[
+ {
+  "id": "home_kitchen_01",
+  "title": "Open the Home Shop",
+  "description": "Cups and cushions are ready.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 1,
+  "requiredLevel": 10,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "home_kitchen",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "star_mug",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_02",
+  "title": "Set the Shelf",
+  "description": "Plates and mugs in neat rows.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 2,
+  "requiredLevel": 10,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "home_kitchen",
+    "items": [
+     {
+      "product": "star_mug",
+      "qty": 3
+     },
+     {
+      "product": "plate",
+      "qty": 3
+     },
+     {
+      "product": "heart_mug",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_03",
+  "title": "Build a Kitchen Set",
+  "description": "A first kitchen for a new home.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 3,
+  "requiredLevel": 10,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "home_kitchen",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "cooking_pot",
+      "qty": 1
+     },
+     {
+      "product": "cutlery",
+      "qty": 1
+     },
+     {
+      "product": "plate",
+      "qty": 2
+     }
+    ],
+    "container": "box_teal",
+    "bow": "yellow",
+    "label": "star",
+    "customer": "adult_woman"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_04",
+  "title": "A Place for Everything",
+  "description": "Cook, cosy or tidy?",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 4,
+  "requiredLevel": 10,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "home_kitchen",
+    "items": [
+     {
+      "product": "frying_pan",
+      "qty": 1
+     },
+     {
+      "product": "cushion",
+      "qty": 1
+     },
+     {
+      "product": "storage_box",
+      "qty": 1
+     },
+     {
+      "product": "plate",
+      "qty": 1
+     },
+     {
+      "product": "table_lamp",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_05",
+  "title": "Handle with Care",
+  "description": "Wrap up the fragile things.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 5,
+  "requiredLevel": 10,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "home_kitchen",
+    "theme": "fragile",
+    "items": [
+     {
+      "product": "star_mug",
+      "qty": 1
+     },
+     {
+      "product": "heart_mug",
+      "qty": 1
+     },
+     {
+      "product": "photo_frame",
+      "qty": 1
+     }
+    ],
+    "container": "padded_box",
+    "bow": "red",
+    "label": "heart",
+    "customer": "fashion"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_06",
+  "title": "Pancake Morning",
+  "description": "Bowl, whisk, pan, flip!",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 6,
+  "requiredLevel": 10,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "home_kitchen",
+    "customer": "baker",
+    "items": [
+     {
+      "product": "mixing_bowl",
+      "qty": 1
+     },
+     {
+      "product": "whisk",
+      "qty": 1
+     },
+     {
+      "product": "frying_pan",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_07",
+  "title": "Cosy Corner",
+  "description": "Something soft for reading time.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 7,
+  "requiredLevel": 10,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "home_kitchen",
+    "customer": "parent",
+    "items": [
+     {
+      "product": "cushion",
+      "qty": 2
+     },
+     {
+      "product": "candle",
+      "qty": 1
+     },
+     {
+      "product": "table_lamp",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "clean",
+    "store": "home_kitchen",
+    "count": 6
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 65,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_08",
+  "title": "Tea for Two",
+  "description": "A teapot and two mugs.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 8,
+  "requiredLevel": 11,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "home_kitchen",
+    "theme": "fragile",
+    "items": [
+     {
+      "product": "teapot",
+      "qty": 1
+     },
+     {
+      "product": "heart_mug",
+      "qty": 2
+     }
+    ],
+    "container": "padded_box",
+    "bow": "green",
+    "label": "smile",
+    "customer": "elder_woman"
+   },
+   {
+    "type": "serve",
+    "store": "home_kitchen",
+    "customer": "elder_woman",
+    "items": [
+     {
+      "product": "kettle",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 67,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_09",
+  "title": "Moving Day",
+  "description": "A truck full of home things.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 9,
+  "requiredLevel": 11,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "home_kitchen",
+    "items": [
+     {
+      "product": "storage_box",
+      "qty": 2
+     },
+     {
+      "product": "blanket",
+      "qty": 2
+     },
+     {
+      "product": "wall_clock",
+      "qty": 2
+     },
+     {
+      "product": "rolling_pin",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "restock",
+    "store": "home_kitchen",
+    "items": [
+     {
+      "product": "blanket",
+      "qty": 2
+     },
+     {
+      "product": "storage_box",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 67,
+   "xp": 50
+  }
+ },
+ {
+  "id": "home_kitchen_10",
+  "title": "Home Sweet Home",
+  "description": "Make a whole house feel happy.",
+  "store": "home_kitchen",
+  "group": "home_kitchen",
+  "order": 10,
+  "requiredLevel": 12,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "home_kitchen",
+    "customer": "family_dad",
+    "items": [
+     {
+      "product": "rug",
+      "qty": 1
+     },
+     {
+      "product": "table_lamp",
+      "qty": 1
+     },
+     {
+      "product": "wall_clock",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "pack",
+    "store": "home_kitchen",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "cooking_pot",
+      "qty": 1
+     },
+     {
+      "product": "rolling_pin",
+      "qty": 1
+     },
+     {
+      "product": "towels",
+      "qty": 1
+     }
+    ],
+    "container": "box_coral",
+    "bow": "blue",
+    "label": "heart",
+    "customer": "adult_man"
+   },
+   {
+    "type": "arrange",
+    "store": "home_kitchen",
+    "items": [
+     {
+      "product": "kettle",
+      "qty": 1
+     },
+     {
+      "product": "rug",
+      "qty": 1
+     },
+     {
+      "product": "plate",
+      "qty": 1
+     },
+     {
+      "product": "dustpan",
+      "qty": 1
+     },
+     {
+      "product": "candle",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 79,
+   "xp": 50
+  }
+ }
+]

@@ -1,0 +1,283 @@
+[
+ {
+  "id": "shared_01",
+  "title": "First Day at the Shop",
+  "description": "Welcome! Help your very first customer find an apple and a banana.",
+  "store": "grocery",
+  "group": "shared",
+  "order": 1,
+  "requiredLevel": 1,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "child_girl",
+    "items": [
+     {
+      "product": "apple",
+      "qty": 1
+     },
+     {
+      "product": "banana",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": "serve",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 37,
+   "xp": 50
+  }
+ },
+ {
+  "id": "shared_02",
+  "title": "Little Shopkeeper School",
+  "description": "Fill a shelf, then sweep up. A tidy shop is a happy shop.",
+  "store": "grocery",
+  "group": "shared",
+  "order": 2,
+  "requiredLevel": 1,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "apple",
+      "qty": 2
+     },
+     {
+      "product": "carrot",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "clean",
+    "store": "grocery",
+    "count": 3
+   }
+  ],
+  "tutorial": "restock",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 47,
+   "xp": 50
+  }
+ },
+ {
+  "id": "shared_03",
+  "title": "Two Shops, One Big Smile",
+  "description": "Your second shop needs stock, and a neighbour is already waiting.",
+  "store": "mini_mart",
+  "group": "shared",
+  "order": 3,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "mini_mart",
+    "items": [
+     {
+      "product": "batteries",
+      "qty": 2
+     },
+     {
+      "product": "mint_gum",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "adult_man",
+    "items": [
+     {
+      "product": "mint_gum",
+      "qty": 1
+     },
+     {
+      "product": "water",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": "delivery",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "shared_04",
+  "title": "District Birthday Party",
+  "description": "Bake the cake and pack the treats for the street party.",
+  "store": "bakery",
+  "group": "shared",
+  "order": 4,
+  "requiredLevel": 4,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "cake",
+    "store": "bakery",
+    "base": "vanilla",
+    "icing": "pink",
+    "toppings": [
+     {
+      "id": "strawberry",
+      "qty": 3
+     },
+     {
+      "id": "candle",
+      "qty": 2
+     }
+    ],
+    "customer": "parent"
+   },
+   {
+    "type": "pack",
+    "store": "bakery",
+    "theme": "bakery",
+    "items": [
+     {
+      "product": "pink_cupcake",
+      "qty": 2
+     },
+     {
+      "product": "choc_cookie",
+      "qty": 2
+     }
+    ],
+    "container": "bakery_box",
+    "bow": "purple",
+    "label": "star",
+    "customer": "family_dad"
+   }
+  ],
+  "tutorial": "cake",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "shared_05",
+  "title": "Grand Opening of the District",
+  "description": "Every shop is open! Show the gadgets and serve the first guests.",
+  "store": "electronics",
+  "group": "shared",
+  "order": 5,
+  "requiredLevel": 14,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "demo",
+    "store": "electronics",
+    "items": [
+     {
+      "product": "radio",
+      "qty": 1
+     },
+     {
+      "product": "desk_fan",
+      "qty": 1
+     },
+     {
+      "product": "robot_vacuum",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "electronics",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "radio",
+      "qty": 1
+     },
+     {
+      "product": "batteries",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "serve",
+    "store": "electronics",
+    "customer": "adult_woman",
+    "items": [
+     {
+      "product": "headphones",
+      "qty": 1
+     },
+     {
+      "product": "digital_clock",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": "demo",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 83,
+   "xp": 50
+  }
+ }
+]

@@ -1,0 +1,243 @@
+{
+ "walls": [
+  {
+   "id": "cream",
+   "name": "Vanilla",
+   "color": "#FFF1D0",
+   "cost": 0
+  },
+  {
+   "id": "mint",
+   "name": "Mint",
+   "color": "#D5F0E0",
+   "cost": 40
+  },
+  {
+   "id": "sky",
+   "name": "Sky",
+   "color": "#D3EBF8",
+   "cost": 40
+  },
+  {
+   "id": "blush",
+   "name": "Blush",
+   "color": "#FFDDE2",
+   "cost": 40
+  },
+  {
+   "id": "lilac",
+   "name": "Lilac",
+   "color": "#E6DBF5",
+   "cost": 60
+  },
+  {
+   "id": "sunny",
+   "name": "Sunshine",
+   "color": "#FFE9A0",
+   "cost": 60
+  },
+  {
+   "id": "peach",
+   "name": "Peach",
+   "color": "#FFD9BD",
+   "cost": 60
+  }
+ ],
+ "floors": [
+  {
+   "id": "planks_wood",
+   "name": "Wooden Planks",
+   "pattern": "planks",
+   "color": "#E9C08D",
+   "cost": 0
+  },
+  {
+   "id": "tiles_cream",
+   "name": "Cream Tiles",
+   "pattern": "tiles",
+   "color": "#FBE8C8",
+   "cost": 50
+  },
+  {
+   "id": "checks_mint",
+   "name": "Mint Checks",
+   "pattern": "checks",
+   "color": "#C4E8D4",
+   "cost": 60
+  },
+  {
+   "id": "checks_rose",
+   "name": "Rose Checks",
+   "pattern": "checks",
+   "color": "#FBC9CF",
+   "cost": 60
+  },
+  {
+   "id": "stone_path",
+   "name": "Garden Stones",
+   "pattern": "stone",
+   "color": "#DCD3C4",
+   "cost": 70
+  },
+  {
+   "id": "carpet_blue",
+   "name": "Blue Carpet",
+   "pattern": "carpet",
+   "color": "#B4D5EC",
+   "cost": 80
+  },
+  {
+   "id": "carpet_plum",
+   "name": "Plum Carpet",
+   "pattern": "carpet",
+   "color": "#D3C0EA",
+   "cost": 80
+  }
+ ],
+ "signs": [
+  {
+   "id": "classic",
+   "name": "Classic",
+   "color": "#F2856D",
+   "cost": 0
+  },
+  {
+   "id": "leaf",
+   "name": "Leafy",
+   "color": "#6DB36B",
+   "cost": 30
+  },
+  {
+   "id": "ocean",
+   "name": "Ocean",
+   "color": "#6BA9D6",
+   "cost": 30
+  },
+  {
+   "id": "berry",
+   "name": "Berry",
+   "color": "#E9759A",
+   "cost": 30
+  },
+  {
+   "id": "royal",
+   "name": "Royal",
+   "color": "#9677C2",
+   "cost": 50
+  }
+ ],
+ "items": [
+  {
+   "id": "plant_leafy",
+   "name": "Leafy Plant",
+   "kind": "plant",
+   "cost": 30
+  },
+  {
+   "id": "plant_cactus",
+   "name": "Happy Cactus",
+   "kind": "plant",
+   "cost": 30
+  },
+  {
+   "id": "plant_flowers",
+   "name": "Flower Bucket",
+   "kind": "plant",
+   "cost": 45
+  },
+  {
+   "id": "plant_tree",
+   "name": "Orange Tree",
+   "kind": "plant",
+   "cost": 80
+  },
+  {
+   "id": "banner_rainbow",
+   "name": "Rainbow Flags",
+   "kind": "banner",
+   "cost": 40
+  },
+  {
+   "id": "banner_sweet",
+   "name": "Candy Flags",
+   "kind": "banner",
+   "cost": 40
+  },
+  {
+   "id": "banner_lights",
+   "name": "Garden Lights",
+   "kind": "banner",
+   "cost": 70
+  },
+  {
+   "id": "banner_stars",
+   "name": "Star Garland",
+   "kind": "banner",
+   "cost": 70
+  },
+  {
+   "id": "display_bench",
+   "name": "Rainbow Bench",
+   "kind": "display",
+   "cost": 60
+  },
+  {
+   "id": "display_balloons",
+   "name": "Balloons",
+   "kind": "display",
+   "cost": 35
+  },
+  {
+   "id": "display_bear",
+   "name": "Big Bear",
+   "kind": "display",
+   "cost": 90
+  },
+  {
+   "id": "display_lamp",
+   "name": "Reading Lamp",
+   "kind": "display",
+   "cost": 50
+  },
+  {
+   "id": "display_clock",
+   "name": "Wall Clock",
+   "kind": "display",
+   "cost": 50
+  },
+  {
+   "id": "display_rug",
+   "name": "Round Rug",
+   "kind": "display",
+   "cost": 65
+  },
+  {
+   "id": "event_snowman",
+   "name": "Snow Friend",
+   "kind": "display",
+   "cost": 0,
+   "event": "Winter Wonder"
+  },
+  {
+   "id": "event_blossom",
+   "name": "Blossom Tree",
+   "kind": "display",
+   "cost": 0,
+   "event": "Spring Bloom"
+  },
+  {
+   "id": "event_beach",
+   "name": "Beach Corner",
+   "kind": "display",
+   "cost": 0,
+   "event": "Summer Splash"
+  },
+  {
+   "id": "event_pumpkin",
+   "name": "Smiling Pumpkin",
+   "kind": "display",
+   "cost": 0,
+   "event": "Autumn Harvest"
+  }
+ ]
+}

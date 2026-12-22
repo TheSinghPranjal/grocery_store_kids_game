@@ -1,0 +1,521 @@
+[
+ {
+  "id": "mini_mart_01",
+  "title": "Open the Mini Mart",
+  "description": "A small shop with quick customers.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 1,
+  "requiredLevel": 3,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "slushie",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 41,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_02",
+  "title": "Fill the Drink Cooler",
+  "description": "Keep the cold drinks cold.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 2,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "mini_mart",
+    "items": [
+     {
+      "product": "slushie",
+      "qty": 3
+     },
+     {
+      "product": "water",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 41,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_03",
+  "title": "Lunch in a Hurry",
+  "description": "A sandwich and a drink to go.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 3,
+  "requiredLevel": 3,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "delivery",
+    "items": [
+     {
+      "product": "sandwich",
+      "qty": 1
+     },
+     {
+      "product": "water",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 41,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_04",
+  "title": "Beep, Beep, Bye!",
+  "description": "Speedy scanning at the small till.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 4,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "scan",
+    "store": "mini_mart",
+    "items": [
+     {
+      "product": "sandwich",
+      "qty": 2
+     },
+     {
+      "product": "milk",
+      "qty": 1
+     },
+     {
+      "product": "mint_gum",
+      "qty": 2
+     },
+     {
+      "product": "soap",
+      "qty": 1
+     }
+    ],
+    "payment": "cash",
+    "customer": "adult_man"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 41,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_05",
+  "title": "Rainy Day Rush",
+  "description": "Umbrellas are flying off the shelf.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 5,
+  "requiredLevel": 3,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "adult_woman",
+    "items": [
+     {
+      "product": "umbrella",
+      "qty": 1
+     },
+     {
+      "product": "hot_cocoa",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "umbrella",
+      "qty": 1
+     },
+     {
+      "product": "cup_noodles",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_06",
+  "title": "Tiny Shelf Tidy",
+  "description": "Small shelves, neat rows.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 6,
+  "requiredLevel": 3,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "mini_mart",
+    "items": [
+     {
+      "product": "batteries",
+      "qty": 1
+     },
+     {
+      "product": "slushie",
+      "qty": 1
+     },
+     {
+      "product": "sandwich",
+      "qty": 1
+     },
+     {
+      "product": "crisps",
+      "qty": 1
+     },
+     {
+      "product": "toothbrush",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 41,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_07",
+  "title": "Lights Out!",
+  "description": "The street needs torches and batteries.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 7,
+  "requiredLevel": 4,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "mini_mart",
+    "items": [
+     {
+      "product": "torch",
+      "qty": 2
+     },
+     {
+      "product": "batteries",
+      "qty": 2
+     },
+     {
+      "product": "magazine",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "parent",
+    "items": [
+     {
+      "product": "torch",
+      "qty": 1
+     },
+     {
+      "product": "batteries",
+      "qty": 2
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_08",
+  "title": "Snack Attack",
+  "description": "Hungry children after school.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 8,
+  "requiredLevel": 4,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "toy_kid",
+    "items": [
+     {
+      "product": "crisps",
+      "qty": 1
+     },
+     {
+      "product": "ice_lolly",
+      "qty": 2
+     }
+    ],
+    "payment": "cash"
+   },
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "child_girl",
+    "items": [
+     {
+      "product": "hot_dog",
+      "qty": 1
+     },
+     {
+      "product": "fruit_tea",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_09",
+  "title": "Mop and Shop",
+  "description": "Quick clean, quick sale.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 9,
+  "requiredLevel": 5,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "clean",
+    "store": "mini_mart",
+    "count": 5
+   },
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "pet_owner",
+    "items": [
+     {
+      "product": "rice_ball",
+      "qty": 2
+     },
+     {
+      "product": "orange_juice",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "mini_mart_10",
+  "title": "Mini Mart Marathon",
+  "description": "Three quick customers in a row.",
+  "store": "mini_mart",
+  "group": "mini_mart",
+  "order": 10,
+  "requiredLevel": 5,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "delivery",
+    "items": [
+     {
+      "product": "hot_dog",
+      "qty": 1
+     },
+     {
+      "product": "water",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   },
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "fashion",
+    "items": [
+     {
+      "product": "magazine",
+      "qty": 1
+     },
+     {
+      "product": "fruit_tea",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "serve",
+    "store": "mini_mart",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "plasters",
+      "qty": 1
+     },
+     {
+      "product": "choc_bar",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 65,
+   "xp": 50
+  }
+ }
+]

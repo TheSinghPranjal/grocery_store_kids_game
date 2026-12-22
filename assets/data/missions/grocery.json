@@ -1,0 +1,1341 @@
+[
+ {
+  "id": "grocery_01",
+  "title": "Arrange the Fruit Shelf",
+  "description": "Put the fruit back where it belongs.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 1,
+  "requiredLevel": 1,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "apple",
+      "qty": 1
+     },
+     {
+      "product": "milk",
+      "qty": 1
+     },
+     {
+      "product": "banana",
+      "qty": 1
+     },
+     {
+      "product": "bread",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": "arrange",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 37,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_02",
+  "title": "Help the First Customer",
+  "description": "Someone would like breakfast things.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 2,
+  "requiredLevel": 1,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "adult_woman",
+    "items": [
+     {
+      "product": "milk",
+      "qty": 1
+     },
+     {
+      "product": "bread",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": "serve",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 37,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_03",
+  "title": "Scan Ten Products",
+  "description": "Beep! Practise with the scanner.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 3,
+  "requiredLevel": 1,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "scan",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "apple",
+      "qty": 3
+     },
+     {
+      "product": "orange",
+      "qty": 2
+     },
+     {
+      "product": "milk",
+      "qty": 2
+     },
+     {
+      "product": "bread",
+      "qty": 2
+     },
+     {
+      "product": "cheese",
+      "qty": 1
+     }
+    ],
+    "payment": "tap",
+    "customer": "adult_man"
+   }
+  ],
+  "tutorial": "scan",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 37,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_04",
+  "title": "Receive the First Delivery",
+  "description": "The truck is here! Unpack and sort the boxes.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 4,
+  "requiredLevel": 1,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "apple",
+      "qty": 2
+     },
+     {
+      "product": "milk",
+      "qty": 2
+     },
+     {
+      "product": "crisps",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": "delivery",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 37,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_05",
+  "title": "Find Five Shopping List Items",
+  "description": "A longer list for a sharp-eyed shopkeeper.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 5,
+  "requiredLevel": 1,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "elder_woman",
+    "items": [
+     {
+      "product": "carrot",
+      "qty": 1
+     },
+     {
+      "product": "tomato",
+      "qty": 1
+     },
+     {
+      "product": "cheese",
+      "qty": 1
+     },
+     {
+      "product": "bread",
+      "qty": 1
+     },
+     {
+      "product": "water",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": "serve",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 37,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_06",
+  "title": "Weigh Fresh Apples",
+  "description": "Pop the fruit on the scale and print a label.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 6,
+  "requiredLevel": 1,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "weigh",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "apple",
+      "qty": 3
+     },
+     {
+      "product": "banana",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": "weigh",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 37,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_07",
+  "title": "Refill the Dairy Section",
+  "description": "The fridge looks empty. Fill it up!",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 7,
+  "requiredLevel": 2,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "milk",
+      "qty": 3
+     },
+     {
+      "product": "yoghurt",
+      "qty": 3
+     },
+     {
+      "product": "eggs",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": "restock",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 39,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_08",
+  "title": "Open Your First Checkout",
+  "description": "Take coins and give the right change.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 8,
+  "requiredLevel": 2,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "adult_man",
+    "items": [
+     {
+      "product": "orange",
+      "qty": 1
+     },
+     {
+      "product": "lemon",
+      "qty": 1
+     },
+     {
+      "product": "popcorn",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": "serve",
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 39,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_09",
+  "title": "Clean the Grocery Store",
+  "description": "Oh no, a spill! Wipe every spot.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 9,
+  "requiredLevel": 2,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "clean",
+    "store": "grocery",
+    "count": 6
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 39,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_10",
+  "title": "Complete a Family Shopping Order",
+  "description": "A big family needs a big shop.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 10,
+  "requiredLevel": 2,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "family_dad",
+    "items": [
+     {
+      "product": "milk",
+      "qty": 2
+     },
+     {
+      "product": "eggs",
+      "qty": 1
+     },
+     {
+      "product": "cereal",
+      "qty": 1
+     },
+     {
+      "product": "apple",
+      "qty": 3
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 39,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_11",
+  "title": "Organise the Bakery Counter",
+  "description": "Loaves here, bagels there.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 11,
+  "requiredLevel": 2,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "bagel",
+      "qty": 1
+     },
+     {
+      "product": "baguette",
+      "qty": 1
+     },
+     {
+      "product": "butter",
+      "qty": 1
+     },
+     {
+      "product": "pasta",
+      "qty": 1
+     },
+     {
+      "product": "sliced_bread",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "type": "restock",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "bread",
+      "qty": 3
+     },
+     {
+      "product": "bagel",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_12",
+  "title": "Replenish the Freezer",
+  "description": "Quick, before it melts!",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 12,
+  "requiredLevel": 2,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "ice_cream",
+      "qty": 2
+     },
+     {
+      "product": "ice_lolly",
+      "qty": 2
+     },
+     {
+      "product": "rice",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "restock",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "ice_cream",
+      "qty": 2
+     },
+     {
+      "product": "ice_lolly",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_13",
+  "title": "Serve Three Customers",
+  "description": "The shop is getting busy.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 13,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "choc_bar",
+      "qty": 1
+     },
+     {
+      "product": "banana",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   },
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "bread",
+      "qty": 1
+     },
+     {
+      "product": "honey",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   },
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "adult_woman",
+    "items": [
+     {
+      "product": "grapes",
+      "qty": 1
+     },
+     {
+      "product": "cheese",
+      "qty": 1
+     },
+     {
+      "product": "crackers",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 61,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_14",
+  "title": "Expand the Grocery Aisles",
+  "description": "New shelves need packets and jars.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 14,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "flour",
+      "qty": 2
+     },
+     {
+      "product": "jam",
+      "qty": 2
+     },
+     {
+      "product": "soap",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "arrange",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "flour",
+      "qty": 1
+     },
+     {
+      "product": "jam",
+      "qty": 1
+     },
+     {
+      "product": "soap",
+      "qty": 1
+     },
+     {
+      "product": "frozen_peas",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_15",
+  "title": "Pizza Night",
+  "description": "Everything for a cheesy evening.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 15,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "parent",
+    "items": [
+     {
+      "product": "frozen_pizza",
+      "qty": 1
+     },
+     {
+      "product": "tomato",
+      "qty": 2
+     },
+     {
+      "product": "cheese",
+      "qty": 1
+     },
+     {
+      "product": "berry_fizz",
+      "qty": 2
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 41,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_16",
+  "title": "Weigh the Vegetable Patch",
+  "description": "Potatoes, broccoli and corn, please.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 16,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "weigh",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "potato",
+      "qty": 4
+     },
+     {
+      "product": "broccoli",
+      "qty": 2
+     },
+     {
+      "product": "corn",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 41,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_17",
+  "title": "Baking Day",
+  "description": "Help a baker fill the basket.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 17,
+  "requiredLevel": 3,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "baker",
+    "items": [
+     {
+      "product": "flour",
+      "qty": 2
+     },
+     {
+      "product": "sugar",
+      "qty": 1
+     },
+     {
+      "product": "eggs",
+      "qty": 1
+     },
+     {
+      "product": "butter",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "clean",
+    "store": "grocery",
+    "count": 4
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_18",
+  "title": "Fruit Salad Party",
+  "description": "So many colours!",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 18,
+  "requiredLevel": 4,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "toy_kid",
+    "items": [
+     {
+      "product": "strawberry",
+      "qty": 2
+     },
+     {
+      "product": "grapes",
+      "qty": 1
+     },
+     {
+      "product": "pineapple",
+      "qty": 1
+     },
+     {
+      "product": "pear",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 43,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_19",
+  "title": "The Big Restock",
+  "description": "Three departments at once.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 19,
+  "requiredLevel": 4,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "red_pepper",
+      "qty": 3
+     },
+     {
+      "product": "lettuce",
+      "qty": 3
+     },
+     {
+      "product": "shampoo",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "restock",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "frozen_fries",
+      "qty": 3
+     },
+     {
+      "product": "candy",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_20",
+  "title": "Sparkling Clean Shop",
+  "description": "Cleaning things for a cleaning day.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 20,
+  "requiredLevel": 4,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "adult_man",
+    "items": [
+     {
+      "product": "sponge",
+      "qty": 2
+     },
+     {
+      "product": "dish_soap",
+      "qty": 1
+     },
+     {
+      "product": "toilet_roll",
+      "qty": 2
+     }
+    ],
+    "payment": "cash"
+   },
+   {
+    "type": "clean",
+    "store": "grocery",
+    "count": 7
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_21",
+  "title": "Truck Full of Treats",
+  "description": "Sort snacks, drinks and party things.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 21,
+  "requiredLevel": 5,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "gummy_bears",
+      "qty": 2
+     },
+     {
+      "product": "iced_tea",
+      "qty": 2
+     },
+     {
+      "product": "ice_cubes",
+      "qty": 2
+     },
+     {
+      "product": "bubbles",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 45,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_22",
+  "title": "Pumpkin Season",
+  "description": "Heavy ones first!",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 22,
+  "requiredLevel": 5,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "weigh",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "pumpkin",
+      "qty": 2
+     },
+     {
+      "product": "mushroom",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "elder_woman",
+    "items": [
+     {
+      "product": "pumpkin",
+      "qty": 1
+     },
+     {
+      "product": "mushroom",
+      "qty": 2
+     },
+     {
+      "product": "cream",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_23",
+  "title": "Smoothie Saturday",
+  "description": "Mango, blueberries and yoghurt.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 23,
+  "requiredLevel": 6,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "fashion",
+    "items": [
+     {
+      "product": "mango",
+      "qty": 2
+     },
+     {
+      "product": "blueberry",
+      "qty": 2
+     },
+     {
+      "product": "peach_yoghurt",
+      "qty": 2
+     },
+     {
+      "product": "coconut_water",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 47,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_24",
+  "title": "Neighbourhood Picnic",
+  "description": "A picnic for the whole street.",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 24,
+  "requiredLevel": 6,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "parent",
+    "items": [
+     {
+      "product": "sesame_bun",
+      "qty": 3
+     },
+     {
+      "product": "crisps",
+      "qty": 2
+     },
+     {
+      "product": "lemonade",
+      "qty": 2
+     },
+     {
+      "product": "cherry",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   },
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "family_dad",
+    "items": [
+     {
+      "product": "wraps",
+      "qty": 2
+     },
+     {
+      "product": "cucumber",
+      "qty": 1
+     },
+     {
+      "product": "stickers",
+      "qty": 2
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 57,
+   "xp": 50
+  }
+ },
+ {
+  "id": "grocery_25",
+  "title": "Supermarket Star",
+  "description": "Show everything you have learned!",
+  "store": "grocery",
+  "group": "grocery",
+  "order": 25,
+  "requiredLevel": 7,
+  "difficulty": 3,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "kiwi",
+      "qty": 2
+     },
+     {
+      "product": "tea",
+      "qty": 2
+     },
+     {
+      "product": "bubble_bath",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "weigh",
+    "store": "grocery",
+    "items": [
+     {
+      "product": "kiwi",
+      "qty": 4
+     },
+     {
+      "product": "garlic",
+      "qty": 3
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "grocery",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "tea",
+      "qty": 1
+     },
+     {
+      "product": "honey",
+      "qty": 1
+     },
+     {
+      "product": "rice_cakes",
+      "qty": 1
+     },
+     {
+      "product": "kiwi",
+      "qty": 2
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 69,
+   "xp": 50
+  }
+ }
+]

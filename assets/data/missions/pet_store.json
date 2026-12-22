@@ -1,0 +1,516 @@
+[
+ {
+  "id": "pet_store_01",
+  "title": "Open the Pet Shop",
+  "description": "Woof! The first customer has four legs.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 1,
+  "requiredLevel": 9,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "pet_store",
+    "customer": "pet_owner",
+    "items": [
+     {
+      "product": "dog_food",
+      "qty": 1
+     },
+     {
+      "product": "dog_bowl",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_02",
+  "title": "Fill the Food Shelf",
+  "description": "Hungry pets are coming.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 2,
+  "requiredLevel": 9,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "pet_store",
+    "items": [
+     {
+      "product": "dog_food",
+      "qty": 3
+     },
+     {
+      "product": "cat_food",
+      "qty": 3
+     },
+     {
+      "product": "fish_flakes",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_03",
+  "title": "Prepare a Pet Care Kit",
+  "description": "A new puppy needs a few things.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 3,
+  "requiredLevel": 9,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "pet_store",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "dog_collar",
+      "qty": 1
+     },
+     {
+      "product": "dog_lead",
+      "qty": 1
+     },
+     {
+      "product": "rope_toy",
+      "qty": 1
+     }
+    ],
+    "container": "kit_bag",
+    "bow": "blue",
+    "label": "heart",
+    "customer": "pet_owner"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_04",
+  "title": "Whose Is It?",
+  "description": "Food, toys and beds go in their places.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 4,
+  "requiredLevel": 9,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "pet_store",
+    "items": [
+     {
+      "product": "cat_food",
+      "qty": 1
+     },
+     {
+      "product": "mouse_toy",
+      "qty": 1
+     },
+     {
+      "product": "pet_bed",
+      "qty": 1
+     },
+     {
+      "product": "dog_collar",
+      "qty": 1
+     },
+     {
+      "product": "pet_brush",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_05",
+  "title": "Kitten Comes Home",
+  "description": "Soft, cosy and full of play.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 5,
+  "requiredLevel": 9,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "pet_store",
+    "customer": "child_girl",
+    "items": [
+     {
+      "product": "cat_bowl",
+      "qty": 1
+     },
+     {
+      "product": "mouse_toy",
+      "qty": 1
+     },
+     {
+      "product": "cat_collar",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_06",
+  "title": "Fish Friends",
+  "description": "One bowl and a tin of flakes.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 6,
+  "requiredLevel": 9,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "pet_store",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "fish_bowl",
+      "qty": 1
+     },
+     {
+      "product": "fish_flakes",
+      "qty": 2
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "clean",
+    "store": "pet_store",
+    "count": 5
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 63,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_07",
+  "title": "Pet Parade Delivery",
+  "description": "Boxes for every kind of pet.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 7,
+  "requiredLevel": 9,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "pet_store",
+    "items": [
+     {
+      "product": "bird_seed",
+      "qty": 2
+     },
+     {
+      "product": "dog_lead",
+      "qty": 2
+     },
+     {
+      "product": "pet_bed",
+      "qty": 2
+     },
+     {
+      "product": "rope_toy",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 53,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_08",
+  "title": "Bath Day Kit",
+  "description": "Bubbles and brushes.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 8,
+  "requiredLevel": 10,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "pet_store",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "pet_shampoo",
+      "qty": 1
+     },
+     {
+      "product": "pet_brush",
+      "qty": 1
+     },
+     {
+      "product": "sponge",
+      "qty": 2
+     }
+    ],
+    "container": "kit_bag",
+    "bow": "yellow",
+    "label": "smile",
+    "customer": "elder_man"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 55,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_09",
+  "title": "Bird Garden",
+  "description": "Welcome the birds to the garden.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 9,
+  "requiredLevel": 10,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "pet_store",
+    "customer": "elder_woman",
+    "items": [
+     {
+      "product": "bird_house",
+      "qty": 1
+     },
+     {
+      "product": "bird_seed",
+      "qty": 2
+     }
+    ],
+    "payment": "tap"
+   },
+   {
+    "type": "restock",
+    "store": "pet_store",
+    "items": [
+     {
+      "product": "bird_seed",
+      "qty": 3
+     },
+     {
+      "product": "bird_house",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 65,
+   "xp": 50
+  }
+ },
+ {
+  "id": "pet_store_10",
+  "title": "Best Friends Forever",
+  "description": "Help three pet families.",
+  "store": "pet_store",
+  "group": "pet_store",
+  "order": 10,
+  "requiredLevel": 10,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "pet_store",
+    "customer": "pet_owner",
+    "items": [
+     {
+      "product": "dog_biscuits",
+      "qty": 2
+     },
+     {
+      "product": "rope_toy",
+      "qty": 1
+     },
+     {
+      "product": "pet_bed",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "pack",
+    "store": "pet_store",
+    "theme": "kit",
+    "items": [
+     {
+      "product": "cat_food",
+      "qty": 1
+     },
+     {
+      "product": "cat_bowl",
+      "qty": 1
+     },
+     {
+      "product": "mouse_toy",
+      "qty": 1
+     }
+    ],
+    "container": "kit_bag",
+    "bow": "purple",
+    "label": "heart",
+    "customer": "parent"
+   },
+   {
+    "type": "serve",
+    "store": "pet_store",
+    "customer": "toy_kid",
+    "items": [
+     {
+      "product": "hamster_wheel",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 75,
+   "xp": 50
+  }
+ }
+]

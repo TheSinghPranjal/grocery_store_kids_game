@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "grocery",
+  "name": "Grocery Supermarket",
+  "tagline": "Where your story begins",
+  "unlockLevel": 1,
+  "unlockCost": 0,
+  "activities": [
+   "serve",
+   "restock",
+   "weigh",
+   "delivery",
+   "arrange",
+   "scan",
+   "clean"
+  ],
+  "mapX": 0.125,
+  "mapY": 0.375,
+  "container": "box_coral",
+  "look": {
+   "wall": "cream",
+   "floor": "planks_wood",
+   "sign": "classic"
+  },
+  "building": "assets/art/illustrations/illustration_building_grocery.webp",
+  "details": "assets/art/backgrounds/grocery/background_store_grocery_details.webp",
+  "departments": [
+   {
+    "id": "produce",
+    "name": "Fruits & Vegetables",
+    "shelfType": "produce_basket",
+    "unlockLevel": 1,
+    "products": [
+     "apple",
+     "banana",
+     "orange",
+     "carrot",
+     "tomato",
+     "strawberry",
+     "green_apple",
+     "lemon",
+     "broccoli",
+     "potato",
+     "cucumber",
+     "grapes",
+     "green_grapes",
+     "watermelon",
+     "corn",
+     "onion",
+     "pineapple",
+     "pear",
+     "red_pepper",
+     "yellow_pepper",
+     "lettuce",
+     "peach",
+     "cherry",
+     "pumpkin",
+     "mushroom",
+     "mango",
+     "blueberry",
+     "eggplant",
+     "peas",
+     "kiwi",
+     "coconut",
+     "garlic",
+     "radish"
+    ]
+   },
+   {
+    "id": "dairy",
+    "name": "Dairy",
+    "shelfType": "fridge",
+    "unlockLevel": 1,
+    "products": [
+     "milk",
+     "cheese",
+     "yoghurt",
+     "butter",
+     "eggs",
+     "choc_milk",
+     "cream",
+     "peach_yoghurt",
+     "oat_drink",
+     "soft_cheese",
+     "lemon_yoghurt"
+    ]
+   },
+   {
+    "id": "bread",
+    "name": "Bread & Bakery",
+    "shelfType": "bakery_counter",
+    "unlockLevel": 1,
+    "products": [
+     "bread",
+     "sliced_bread",
+     "bagel",
+     "baguette",
+     "sesame_bun",
+     "wraps",
+     "breadsticks",
+     "crumpets"
+    ]
+   },
+   {
+    "id": "snacks",
+    "name": "Snacks & Biscuits",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 1,
+    "products": [
+     "crisps",
+     "biscuits",
+     "popcorn",
+     "pretzel",
+     "choc_bar",
+     "crackers",
+     "candy",
+     "gummy_bears",
+     "mixed_nuts",
+     "oat_bar",
+     "corn_puffs",
+     "rice_cakes"
+    ]
+   },
+   {
+    "id": "drinks",
+    "name": "Drinks",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 1,
+    "products": [
+     "water",
+     "orange_juice",
+     "apple_juice",
+     "lemonade",
+     "berry_fizz",
+     "grape_juice",
+     "iced_tea",
+     "coconut_water",
+     "sparkling_water"
+    ]
+   },
+   {
+    "id": "frozen",
+    "name": "Frozen Food",
+    "shelfType": "freezer",
+    "unlockLevel": 2,
+    "products": [
+     "ice_cream",
+     "ice_lolly",
+     "frozen_peas",
+     "frozen_pizza",
+     "fish_fingers",
+     "frozen_fries",
+     "ice_cubes",
+     "waffles",
+     "frozen_berries"
+    ]
+   },
+   {
+    "id": "pantry",
+    "name": "Packaged Groceries",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 2,
+    "products": [
+     "pasta",
+     "rice",
+     "cereal",
+     "flour",
+     "sugar",
+     "honey",
+     "jam",
+     "ketchup",
+     "bean_can",
+     "tomato_soup",
+     "peanut_butter",
+     "oats",
+     "olive_oil",
+     "sweetcorn_can",
+     "noodles",
+     "tea"
+    ]
+   },
+   {
+    "id": "care",
+    "name": "Personal Care",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 3,
+    "products": [
+     "toothbrush",
+     "toothpaste",
+     "soap",
+     "shampoo",
+     "hand_wash",
+     "tissues",
+     "comb",
+     "sun_cream",
+     "bubble_bath"
+    ]
+   },
+   {
+    "id": "household",
+    "name": "Household",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 4,
+    "products": [
+     "sponge",
+     "dish_soap",
+     "toilet_roll",
+     "paper_towel",
+     "laundry_powder",
+     "broom",
+     "bucket",
+     "light_bulb",
+     "rubber_gloves"
+    ]
+   },
+   {
+    "id": "little_gifts",
+    "name": "Toys & Small Gifts",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 5,
+    "products": [
+     "bubbles",
+     "pinwheel",
+     "yoyo",
+     "stickers",
+     "party_balloon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mini_mart",
+  "name": "Mini Mart",
+  "tagline": "Quick stops, big smiles",
+  "unlockLevel": 3,
+  "unlockCost": 150,
+  "activities": [
+   "serve",
+   "restock",
+   "delivery",
+   "arrange",
+   "scan",
+   "clean"
+  ],
+  "mapX": 0.31,
+  "mapY": 0.375,
+  "container": "box_coral",
+  "look": {
+   "wall": "sky",
+   "floor": "tiles_cream",
+   "sign": "ocean"
+  },
+  "building": "assets/art/illustrations/illustration_building_mini_mart.webp",
+  "details": "assets/art/backgrounds/mini_mart/background_store_mini_mart_details.webp",
+  "departments": [
+   {
+    "id": "mm_drinks",
+    "name": "Cool Drinks",
+    "shelfType": "fridge",
+    "unlockLevel": 3,
+    "products": [
+     "slushie",
+     "hot_cocoa",
+     "fruit_tea",
+     "water",
+     "milk",
+     "berry_fizz",
+     "orange_juice"
+    ]
+   },
+   {
+    "id": "mm_snacks",
+    "name": "Quick Snacks",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 3,
+    "products": [
+     "mint_gum",
+     "magazine",
+     "crisps",
+     "choc_bar",
+     "crackers",
+     "ice_lolly"
+    ]
+   },
+   {
+    "id": "mm_food",
+    "name": "Ready to Eat",
+    "shelfType": "bakery_counter",
+    "unlockLevel": 3,
+    "products": [
+     "sandwich",
+     "cup_noodles",
+     "hot_dog",
+     "rice_ball",
+     "bread",
+     "sliced_bread"
+    ]
+   },
+   {
+    "id": "mm_essentials",
+    "name": "Little Essentials",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 3,
+    "products": [
+     "batteries",
+     "umbrella",
+     "torch",
+     "keyring",
+     "plasters",
+     "toothbrush",
+     "soap",
+     "tissues"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bakery",
+  "name": "Bakery & Sweet Shop",
+  "tagline": "Warm bread and pretty cakes",
+  "unlockLevel": 4,
+  "unlockCost": 250,
+  "activities": [
+   "serve",
+   "restock",
+   "cake",
+   "pack",
+   "arrange",
+   "delivery"
+  ],
+  "mapX": 0.5,
+  "mapY": 0.375,
+  "container": "bakery_box",
+  "look": {
+   "wall": "blush",
+   "floor": "checks_rose",
+   "sign": "berry"
+  },
+  "building": "assets/art/illustrations/illustration_building_bakery.webp",
+  "details": "assets/art/backgrounds/bakery/background_store_bakery_details.webp",
+  "departments": [
+   {
+    "id": "bk_bread",
+    "name": "Breads",
+    "shelfType": "bakery_counter",
+    "unlockLevel": 4,
+    "products": [
+     "country_loaf",
+     "braided_bread",
+     "cinnamon_swirl"
+    ]
+   },
+   {
+    "id": "bk_pastry",
+    "name": "Pastries",
+    "shelfType": "bakery_counter",
+    "unlockLevel": 4,
+    "products": [
+     "croissant",
+     "choc_pastry",
+     "fruit_danish",
+     "eclair"
+    ]
+   },
+   {
+    "id": "bk_cookies",
+    "name": "Cookies",
+    "shelfType": "bakery_counter",
+    "unlockLevel": 4,
+    "products": [
+     "choc_cookie",
+     "ginger_person",
+     "macarons",
+     "cocoa_cookie"
+    ]
+   },
+   {
+    "id": "bk_cakes",
+    "name": "Cakes & Cupcakes",
+    "shelfType": "bakery_counter",
+    "unlockLevel": 4,
+    "products": [
+     "pink_cupcake",
+     "cocoa_cupcake",
+     "muffin",
+     "berry_cake",
+     "cocoa_cake",
+     "rainbow_cake",
+     "cherry_pie"
+    ]
+   },
+   {
+    "id": "bk_donuts",
+    "name": "Doughnuts & Sweets",
+    "shelfType": "bakery_counter",
+    "unlockLevel": 4,
+    "products": [
+     "pink_donut",
+     "choc_donut",
+     "truffles",
+     "choc_box",
+     "swirl_lolly"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "toy_store",
+  "name": "Toy Store",
+  "tagline": "Play, wrap and share",
+  "unlockLevel": 5,
+  "unlockCost": 350,
+  "activities": [
+   "serve",
+   "restock",
+   "pack",
+   "demo",
+   "arrange",
+   "delivery"
+  ],
+  "mapX": 0.69,
+  "mapY": 0.375,
+  "container": "box_coral",
+  "look": {
+   "wall": "sunny",
+   "floor": "carpet_blue",
+   "sign": "classic"
+  },
+  "building": "assets/art/illustrations/illustration_building_toy_store.webp",
+  "details": "assets/art/backgrounds/toy_store/background_store_toy_store_details.webp",
+  "departments": [
+   {
+    "id": "ty_plush",
+    "name": "Soft Toys",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 5,
+    "products": [
+     "teddy_bear",
+     "bunny_plush",
+     "rag_doll"
+    ]
+   },
+   {
+    "id": "ty_wheels",
+    "name": "Things That Go",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 5,
+    "products": [
+     "toy_car",
+     "toy_train",
+     "toy_plane",
+     "toy_rocket",
+     "blue_car"
+    ]
+   },
+   {
+    "id": "ty_build",
+    "name": "Build & Think",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 5,
+    "products": [
+     "building_blocks",
+     "puzzle",
+     "board_game",
+     "abacus",
+     "robot"
+    ]
+   },
+   {
+    "id": "ty_play",
+    "name": "Outdoor Play",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 5,
+    "products": [
+     "football",
+     "beach_ball",
+     "kite",
+     "spinning_top",
+     "bubbles",
+     "pinwheel",
+     "yoyo"
+    ]
+   },
+   {
+    "id": "ty_animals",
+    "name": "Toy Animals",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 5,
+    "products": [
+     "toy_dino",
+     "rubber_duck"
+    ]
+   },
+   {
+    "id": "ty_music",
+    "name": "Music Makers",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 6,
+    "products": [
+     "drum",
+     "xylophone",
+     "trumpet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bookstore",
+  "name": "Books & Stationery",
+  "tagline": "Stories, pencils and paint",
+  "unlockLevel": 6,
+  "unlockCost": 450,
+  "activities": [
+   "serve",
+   "restock",
+   "pack",
+   "arrange",
+   "delivery",
+   "clean"
+  ],
+  "mapX": 0.875,
+  "mapY": 0.375,
+  "container": "kit_bag",
+  "look": {
+   "wall": "mint",
+   "floor": "planks_wood",
+   "sign": "leaf"
+  },
+  "building": "assets/art/illustrations/illustration_building_bookstore.webp",
+  "details": "assets/art/backgrounds/bookstore/background_store_bookstore_details.webp",
+  "departments": [
+   {
+    "id": "bs_write",
+    "name": "Pens & Pencils",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 6,
+    "products": [
+     "pencil",
+     "pen",
+     "crayons",
+     "markers",
+     "eraser",
+     "sharpener"
+    ]
+   },
+   {
+    "id": "bs_paper",
+    "name": "Notebooks",
+    "shelfType": "bookcase",
+    "unlockLevel": 6,
+    "products": [
+     "notebook",
+     "sketch_pad",
+     "craft_paper"
+    ]
+   },
+   {
+    "id": "bs_books",
+    "name": "Books",
+    "shelfType": "bookcase",
+    "unlockLevel": 6,
+    "products": [
+     "story_book",
+     "animal_book",
+     "colouring_book",
+     "space_book",
+     "ocean_book"
+    ]
+   },
+   {
+    "id": "bs_art",
+    "name": "Art Corner",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 6,
+    "products": [
+     "paint_set",
+     "paintbrush",
+     "glue_stick",
+     "scissors",
+     "stickers"
+    ]
+   },
+   {
+    "id": "bs_school",
+    "name": "School Things",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 6,
+    "products": [
+     "school_bag",
+     "ruler",
+     "pencil_case",
+     "globe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "flower_gift",
+  "name": "Flower & Gift Shop",
+  "tagline": "Bouquets for every day",
+  "unlockLevel": 7,
+  "unlockCost": 550,
+  "activities": [
+   "serve",
+   "restock",
+   "bouquet",
+   "pack",
+   "arrange",
+   "delivery"
+  ],
+  "mapX": 0.125,
+  "mapY": 0.7,
+  "container": "box_coral",
+  "look": {
+   "wall": "lilac",
+   "floor": "stone_path",
+   "sign": "berry"
+  },
+  "building": "assets/art/illustrations/illustration_building_flower_gift.webp",
+  "details": "assets/art/backgrounds/flower_gift/background_store_flower_gift_details.webp",
+  "departments": [
+   {
+    "id": "fg_flowers",
+    "name": "Fresh Flowers",
+    "shelfType": "flower_stand",
+    "unlockLevel": 7,
+    "products": [
+     "red_rose",
+     "pink_rose",
+     "sunflower",
+     "red_tulip",
+     "yellow_tulip",
+     "daisy",
+     "lavender",
+     "lily"
+    ]
+   },
+   {
+    "id": "fg_plants",
+    "name": "Bouquets & Plants",
+    "shelfType": "flower_stand",
+    "unlockLevel": 7,
+    "products": [
+     "mixed_bouquet",
+     "cactus",
+     "leafy_plant"
+    ]
+   },
+   {
+    "id": "fg_gifts",
+    "name": "Gifts",
+    "shelfType": "gift_display",
+    "unlockLevel": 7,
+    "products": [
+     "gift_box",
+     "gift_bag",
+     "snow_globe",
+     "flower_vase",
+     "truffles",
+     "choc_box"
+    ]
+   },
+   {
+    "id": "fg_cards",
+    "name": "Cards & Ribbons",
+    "shelfType": "gift_display",
+    "unlockLevel": 7,
+    "products": [
+     "heart_card",
+     "sunny_card",
+     "red_ribbon",
+     "blue_ribbon",
+     "pink_balloon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fashion",
+  "name": "Fashion & Accessories",
+  "tagline": "Dress up and shine",
+  "unlockLevel": 8,
+  "unlockCost": 650,
+  "activities": [
+   "serve",
+   "restock",
+   "outfit",
+   "fold",
+   "delivery",
+   "arrange",
+   "pack"
+  ],
+  "mapX": 0.31,
+  "mapY": 0.7,
+  "container": "box_coral",
+  "look": {
+   "wall": "blush",
+   "floor": "carpet_plum",
+   "sign": "royal"
+  },
+  "building": "assets/art/illustrations/illustration_building_fashion.webp",
+  "details": "assets/art/backgrounds/fashion/background_store_fashion_details.webp",
+  "departments": [
+   {
+    "id": "fs_tops",
+    "name": "Tops",
+    "shelfType": "clothing_rack",
+    "unlockLevel": 8,
+    "products": [
+     "star_tee",
+     "stripy_tee",
+     "blue_shirt",
+     "heart_jumper"
+    ]
+   },
+   {
+    "id": "fs_bottoms",
+    "name": "Bottoms",
+    "shelfType": "clothing_rack",
+    "unlockLevel": 8,
+    "products": [
+     "blue_jeans",
+     "green_trousers",
+     "red_shorts",
+     "pink_skirt"
+    ]
+   },
+   {
+    "id": "fs_dresses",
+    "name": "Dresses",
+    "shelfType": "clothing_rack",
+    "unlockLevel": 8,
+    "products": [
+     "yellow_dress",
+     "flower_dress"
+    ]
+   },
+   {
+    "id": "fs_shoes",
+    "name": "Shoes",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 8,
+    "products": [
+     "red_trainers",
+     "yellow_boots",
+     "sandals",
+     "cosy_socks"
+    ]
+   },
+   {
+    "id": "fs_extras",
+    "name": "Hats & Extras",
+    "shelfType": "gift_display",
+    "unlockLevel": 8,
+    "products": [
+     "sun_hat",
+     "blue_cap",
+     "bobble_hat",
+     "handbag",
+     "sunglasses",
+     "wrist_watch",
+     "scarf",
+     "bead_necklace"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pet_store",
+  "name": "Pet Supplies",
+  "tagline": "Treats for furry friends",
+  "unlockLevel": 9,
+  "unlockCost": 750,
+  "activities": [
+   "serve",
+   "restock",
+   "pack",
+   "arrange",
+   "delivery",
+   "clean"
+  ],
+  "mapX": 0.5,
+  "mapY": 0.7,
+  "container": "kit_bag",
+  "look": {
+   "wall": "mint",
+   "floor": "checks_mint",
+   "sign": "leaf"
+  },
+  "building": "assets/art/illustrations/illustration_building_pet_store.webp",
+  "details": "assets/art/backgrounds/pet_store/background_store_pet_store_details.webp",
+  "departments": [
+   {
+    "id": "pt_food",
+    "name": "Pet Food",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 9,
+    "products": [
+     "dog_food",
+     "cat_food",
+     "fish_flakes",
+     "bird_seed",
+     "dog_biscuits"
+    ]
+   },
+   {
+    "id": "pt_bowls",
+    "name": "Bowls",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 9,
+    "products": [
+     "dog_bowl",
+     "cat_bowl"
+    ]
+   },
+   {
+    "id": "pt_toys",
+    "name": "Pet Toys",
+    "shelfType": "toy_shelf",
+    "unlockLevel": 9,
+    "products": [
+     "rope_toy",
+     "mouse_toy",
+     "hamster_wheel"
+    ]
+   },
+   {
+    "id": "pt_walk",
+    "name": "Collars & Leads",
+    "shelfType": "gift_display",
+    "unlockLevel": 9,
+    "products": [
+     "dog_collar",
+     "cat_collar",
+     "dog_lead"
+    ]
+   },
+   {
+    "id": "pt_care",
+    "name": "Grooming",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 9,
+    "products": [
+     "pet_brush",
+     "pet_shampoo",
+     "sponge"
+    ]
+   },
+   {
+    "id": "pt_home",
+    "name": "Beds & Homes",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 9,
+    "products": [
+     "pet_bed",
+     "pet_carrier",
+     "fish_bowl",
+     "bird_house"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "home_kitchen",
+  "name": "Home & Kitchen",
+  "tagline": "Cosy things for every room",
+  "unlockLevel": 10,
+  "unlockCost": 850,
+  "activities": [
+   "serve",
+   "restock",
+   "pack",
+   "arrange",
+   "delivery",
+   "clean"
+  ],
+  "mapX": 0.69,
+  "mapY": 0.7,
+  "container": "box_coral",
+  "look": {
+   "wall": "peach",
+   "floor": "tiles_cream",
+   "sign": "ocean"
+  },
+  "building": "assets/art/illustrations/illustration_building_home_kitchen.webp",
+  "details": "assets/art/backgrounds/home_kitchen/background_store_home_kitchen_details.webp",
+  "departments": [
+   {
+    "id": "hk_table",
+    "name": "Cups & Plates",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 10,
+    "products": [
+     "star_mug",
+     "heart_mug",
+     "plate",
+     "mixing_bowl",
+     "cutlery"
+    ]
+   },
+   {
+    "id": "hk_cook",
+    "name": "Cooking",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 10,
+    "products": [
+     "cooking_pot",
+     "frying_pan",
+     "kettle",
+     "teapot",
+     "rolling_pin",
+     "whisk"
+    ]
+   },
+   {
+    "id": "hk_cosy",
+    "name": "Cosy Home",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 10,
+    "products": [
+     "towels",
+     "cushion",
+     "blanket",
+     "rug"
+    ]
+   },
+   {
+    "id": "hk_decor",
+    "name": "Decorations",
+    "shelfType": "gift_display",
+    "unlockLevel": 10,
+    "products": [
+     "table_lamp",
+     "candle",
+     "wall_clock",
+     "photo_frame",
+     "flower_vase"
+    ]
+   },
+   {
+    "id": "hk_tidy",
+    "name": "Tidy Up",
+    "shelfType": "grocery_shelf",
+    "unlockLevel": 10,
+    "products": [
+     "storage_box",
+     "dustpan",
+     "broom",
+     "bucket",
+     "sponge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "electronics",
+  "name": "Electronics & Gadgets",
+  "tagline": "Beep, click, wow!",
+  "unlockLevel": 12,
+  "unlockCost": 1000,
+  "activities": [
+   "serve",
+   "restock",
+   "demo",
+   "pack",
+   "arrange",
+   "delivery"
+  ],
+  "mapX": 0.875,
+  "mapY": 0.7,
+  "container": "padded_box",
+  "look": {
+   "wall": "sky",
+   "floor": "carpet_blue",
+   "sign": "royal"
+  },
+  "building": "assets/art/illustrations/illustration_building_electronics.webp",
+  "details": "assets/art/backgrounds/electronics/background_store_electronics_details.webp",
+  "departments": [
+   {
+    "id": "el_sound",
+    "name": "Music & Sound",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 12,
+    "products": [
+     "headphones",
+     "speaker",
+     "radio",
+     "microphone"
+    ]
+   },
+   {
+    "id": "el_desk",
+    "name": "Computers",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 12,
+    "products": [
+     "keyboard",
+     "computer_mouse",
+     "laptop",
+     "learning_tablet"
+    ]
+   },
+   {
+    "id": "el_gadgets",
+    "name": "Gadgets",
+    "shelfType": "gift_display",
+    "unlockLevel": 12,
+    "products": [
+     "camera",
+     "smart_phone",
+     "smart_watch",
+     "game_console",
+     "telescope",
+     "batteries",
+     "torch"
+    ]
+   },
+   {
+    "id": "el_home",
+    "name": "Small Appliances",
+    "shelfType": "homeware_shelf",
+    "unlockLevel": 12,
+    "products": [
+     "digital_clock",
+     "toaster",
+     "blender",
+     "desk_fan",
+     "robot_vacuum",
+     "hair_dryer",
+     "light_bulb"
+    ]
+   }
+  ]
+ }
+]

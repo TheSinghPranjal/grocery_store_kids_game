@@ -1,0 +1,106 @@
+[
+ {
+  "id": "child_girl",
+  "name": "Zuri",
+  "type": "school",
+  "personality": "cheerful",
+  "preferredStore": "bookstore",
+  "rewardMultiplier": 1.0
+ },
+ {
+  "id": "child_boy",
+  "name": "Finn",
+  "type": "quick",
+  "personality": "curious",
+  "preferredStore": "mini_mart",
+  "rewardMultiplier": 1.0
+ },
+ {
+  "id": "adult_man",
+  "name": "Marcus",
+  "type": "bulk",
+  "personality": "calm",
+  "preferredStore": "grocery",
+  "rewardMultiplier": 1.1
+ },
+ {
+  "id": "adult_woman",
+  "name": "Elena",
+  "type": "gift",
+  "personality": "kind",
+  "preferredStore": "flower_gift",
+  "rewardMultiplier": 1.1
+ },
+ {
+  "id": "parent",
+  "name": "Priya",
+  "type": "family",
+  "personality": "busy",
+  "preferredStore": "grocery",
+  "rewardMultiplier": 1.2
+ },
+ {
+  "id": "family_dad",
+  "name": "Tom",
+  "type": "family",
+  "personality": "funny",
+  "preferredStore": "grocery",
+  "rewardMultiplier": 1.2
+ },
+ {
+  "id": "elder_woman",
+  "name": "Nana Rose",
+  "type": "regular",
+  "personality": "gentle",
+  "preferredStore": "bakery",
+  "rewardMultiplier": 1.1
+ },
+ {
+  "id": "elder_man",
+  "name": "Mr Otis",
+  "type": "regular",
+  "personality": "patient",
+  "preferredStore": "home_kitchen",
+  "rewardMultiplier": 1.1
+ },
+ {
+  "id": "delivery",
+  "name": "Ravi",
+  "type": "quick",
+  "personality": "speedy",
+  "preferredStore": "mini_mart",
+  "rewardMultiplier": 1.0
+ },
+ {
+  "id": "baker",
+  "name": "Greta",
+  "type": "bulk",
+  "personality": "jolly",
+  "preferredStore": "bakery",
+  "rewardMultiplier": 1.1
+ },
+ {
+  "id": "fashion",
+  "name": "Amara",
+  "type": "special",
+  "personality": "stylish",
+  "preferredStore": "fashion",
+  "rewardMultiplier": 1.2
+ },
+ {
+  "id": "toy_kid",
+  "name": "Yuki",
+  "type": "birthday",
+  "personality": "excited",
+  "preferredStore": "toy_store",
+  "rewardMultiplier": 1.1
+ },
+ {
+  "id": "pet_owner",
+  "name": "Rowan",
+  "type": "special",
+  "personality": "warm",
+  "preferredStore": "pet_store",
+  "rewardMultiplier": 1.1
+ }
+]

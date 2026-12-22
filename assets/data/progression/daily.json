@@ -1,0 +1,92 @@
+{
+ "goals": [
+  {
+   "id": "serve",
+   "text": "Serve 3 customers",
+   "counter": "customers",
+   "target": 3,
+   "coins": 30
+  },
+  {
+   "id": "scan",
+   "text": "Scan 12 items",
+   "counter": "scanned",
+   "target": 12,
+   "coins": 25
+  },
+  {
+   "id": "stock",
+   "text": "Fill 10 shelf spaces",
+   "counter": "restocked",
+   "target": 10,
+   "coins": 25
+  },
+  {
+   "id": "clean",
+   "text": "Wipe 5 spots",
+   "counter": "cleaned",
+   "target": 5,
+   "coins": 20
+  },
+  {
+   "id": "sort",
+   "text": "Sort 8 items",
+   "counter": "sorted",
+   "target": 8,
+   "coins": 25
+  },
+  {
+   "id": "mission",
+   "text": "Finish 1 mission",
+   "counter": "missions",
+   "target": 1,
+   "coins": 30
+  }
+ ],
+ "events": [
+  {
+   "name": "Winter Wonder",
+   "reward": "event_snowman",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "counter": "customers",
+   "target": 8
+  },
+  {
+   "name": "Spring Bloom",
+   "reward": "event_blossom",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "counter": "customers",
+   "target": 8
+  },
+  {
+   "name": "Summer Splash",
+   "reward": "event_beach",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "counter": "customers",
+   "target": 8
+  },
+  {
+   "name": "Autumn Harvest",
+   "reward": "event_pumpkin",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "counter": "customers",
+   "target": 8
+  }
+ ]
+}

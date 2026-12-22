@@ -1,0 +1,518 @@
+[
+ {
+  "id": "flower_gift_01",
+  "title": "Open the Flower Shop",
+  "description": "Good morning, tulips!",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 1,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "flower_gift",
+    "customer": "elder_woman",
+    "items": [
+     {
+      "product": "red_tulip",
+      "qty": 2
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_02",
+  "title": "Water and Fill",
+  "description": "Fresh flowers for the stand.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 2,
+  "requiredLevel": 7,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "restock",
+    "store": "flower_gift",
+    "items": [
+     {
+      "product": "red_rose",
+      "qty": 3
+     },
+     {
+      "product": "sunflower",
+      "qty": 3
+     },
+     {
+      "product": "yellow_tulip",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_03",
+  "title": "Arrange a Fresh Bouquet",
+  "description": "Three roses, wrapped with love.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 3,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "flower_gift",
+    "theme": "bouquet",
+    "items": [
+     {
+      "product": "red_rose",
+      "qty": 3
+     }
+    ],
+    "container": "wrap_pink",
+    "bow": "red",
+    "label": "heart",
+    "customer": "adult_man"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_04",
+  "title": "Sunny Bouquet",
+  "description": "Yellow, yellow, yellow!",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 4,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "flower_gift",
+    "theme": "bouquet",
+    "items": [
+     {
+      "product": "sunflower",
+      "qty": 2
+     },
+     {
+      "product": "yellow_tulip",
+      "qty": 2
+     }
+    ],
+    "container": "wrap_sky",
+    "bow": "yellow",
+    "label": "heart",
+    "customer": "child_girl"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_05",
+  "title": "Cards and Kisses",
+  "description": "Find a card and a gift bag.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 5,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "flower_gift",
+    "customer": "child_boy",
+    "items": [
+     {
+      "product": "heart_card",
+      "qty": 1
+     },
+     {
+      "product": "gift_bag",
+      "qty": 1
+     },
+     {
+      "product": "pink_rose",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_06",
+  "title": "Prepare a Present",
+  "description": "A chocolate surprise in a box.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 6,
+  "requiredLevel": 7,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "flower_gift",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "choc_box",
+      "qty": 1
+     },
+     {
+      "product": "sunny_card",
+      "qty": 1
+     }
+    ],
+    "container": "box_pink",
+    "bow": "red",
+    "label": "heart",
+    "customer": "parent"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 49,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_07",
+  "title": "Tidy the Gift Corner",
+  "description": "Cards, plants and presents.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 7,
+  "requiredLevel": 8,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "flower_gift",
+    "items": [
+     {
+      "product": "cactus",
+      "qty": 1
+     },
+     {
+      "product": "heart_card",
+      "qty": 1
+     },
+     {
+      "product": "gift_box",
+      "qty": 1
+     },
+     {
+      "product": "red_rose",
+      "qty": 1
+     },
+     {
+      "product": "blue_ribbon",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 51,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_08",
+  "title": "Wedding Morning",
+  "description": "White and lavender for a special day.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 8,
+  "requiredLevel": 8,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "flower_gift",
+    "theme": "bouquet",
+    "items": [
+     {
+      "product": "lavender",
+      "qty": 2
+     },
+     {
+      "product": "daisy",
+      "qty": 3
+     }
+    ],
+    "container": "wrap_mint",
+    "bow": "purple",
+    "label": "heart",
+    "customer": "fashion"
+   },
+   {
+    "type": "serve",
+    "store": "flower_gift",
+    "customer": "fashion",
+    "items": [
+     {
+      "product": "flower_vase",
+      "qty": 1
+     },
+     {
+      "product": "blue_ribbon",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 61,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_09",
+  "title": "Balloons and Blooms",
+  "description": "A get-well-soon delivery.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 9,
+  "requiredLevel": 8,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "flower_gift",
+    "items": [
+     {
+      "product": "pink_balloon",
+      "qty": 2
+     },
+     {
+      "product": "leafy_plant",
+      "qty": 2
+     },
+     {
+      "product": "daisy",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "flower_gift",
+    "customer": "pet_owner",
+    "items": [
+     {
+      "product": "pink_balloon",
+      "qty": 2
+     },
+     {
+      "product": "leafy_plant",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 61,
+   "xp": 50
+  }
+ },
+ {
+  "id": "flower_gift_10",
+  "title": "Flower Festival",
+  "description": "The whole street smells wonderful.",
+  "store": "flower_gift",
+  "group": "flower_gift",
+  "order": 10,
+  "requiredLevel": 9,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "flower_gift",
+    "theme": "bouquet",
+    "items": [
+     {
+      "product": "lily",
+      "qty": 2
+     },
+     {
+      "product": "pink_rose",
+      "qty": 2
+     },
+     {
+      "product": "lavender",
+      "qty": 1
+     }
+    ],
+    "container": "wrap_butter",
+    "bow": "green",
+    "label": "heart",
+    "customer": "elder_woman"
+   },
+   {
+    "type": "pack",
+    "store": "flower_gift",
+    "theme": "gift",
+    "items": [
+     {
+      "product": "snow_globe",
+      "qty": 1
+     },
+     {
+      "product": "sunny_card",
+      "qty": 1
+     }
+    ],
+    "container": "box_blue",
+    "bow": "yellow",
+    "label": "star",
+    "customer": "elder_man"
+   },
+   {
+    "type": "serve",
+    "store": "flower_gift",
+    "customer": "adult_woman",
+    "items": [
+     {
+      "product": "mixed_bouquet",
+      "qty": 1
+     },
+     {
+      "product": "cactus",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 73,
+   "xp": 50
+  }
+ }
+]

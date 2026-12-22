@@ -1,0 +1,297 @@
+[
+ {
+  "id": "slushie",
+  "name": "Berry Slushie",
+  "categoryId": "mm_drinks",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_slushie.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_slushie.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 3,
+  "stockCapacity": 10,
+  "weight": 400,
+  "barcode": "2000958199",
+  "shelfType": "fridge",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Cold and ready to sip.",
+  "rarity": "common",
+  "tags": [
+   "cold",
+   "drink"
+  ]
+ },
+ {
+  "id": "hot_cocoa",
+  "name": "Hot Cocoa",
+  "categoryId": "mm_drinks",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_hot_cocoa.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_hot_cocoa.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 3,
+  "stockCapacity": 10,
+  "weight": 400,
+  "barcode": "2000966118",
+  "shelfType": "fridge",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Cold and ready to sip.",
+  "rarity": "common",
+  "tags": [
+   "drink"
+  ]
+ },
+ {
+  "id": "fruit_tea",
+  "name": "Fruit Tea",
+  "categoryId": "mm_drinks",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_fruit_tea.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_fruit_tea.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 4,
+  "stockCapacity": 10,
+  "weight": 400,
+  "barcode": "2000974037",
+  "shelfType": "fridge",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Cold and ready to sip.",
+  "rarity": "common",
+  "tags": [
+   "drink"
+  ]
+ },
+ {
+  "id": "mint_gum",
+  "name": "Mint Gum",
+  "categoryId": "mm_snacks",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_mint_gum.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_mint_gum.webp",
+  "basePrice": 1,
+  "unlockedAtLevel": 3,
+  "stockCapacity": 10,
+  "weight": 90,
+  "barcode": "2000981956",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Grab one and go.",
+  "rarity": "common",
+  "tags": [
+   "sweet"
+  ]
+ },
+ {
+  "id": "magazine",
+  "name": "Fun Magazine",
+  "categoryId": "mm_snacks",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_magazine.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_magazine.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 4,
+  "stockCapacity": 10,
+  "weight": 90,
+  "barcode": "2000989875",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Grab one and go.",
+  "rarity": "common",
+  "tags": [
+   "read"
+  ]
+ },
+ {
+  "id": "sandwich",
+  "name": "Sandwich",
+  "categoryId": "mm_food",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_sandwich.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_sandwich.webp",
+  "basePrice": 4,
+  "unlockedAtLevel": 3,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2000997794",
+  "shelfType": "bakery_counter",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Lunch in a hurry.",
+  "rarity": "common",
+  "tags": [
+   "lunch"
+  ]
+ },
+ {
+  "id": "cup_noodles",
+  "name": "Cup Noodles",
+  "categoryId": "mm_food",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_cup_noodles.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_cup_noodles.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 3,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2001005713",
+  "shelfType": "bakery_counter",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Lunch in a hurry.",
+  "rarity": "common",
+  "tags": [
+   "lunch"
+  ]
+ },
+ {
+  "id": "hot_dog",
+  "name": "Hot Dog",
+  "categoryId": "mm_food",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_hot_dog.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_hot_dog.webp",
+  "basePrice": 4,
+  "unlockedAtLevel": 4,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2001013632",
+  "shelfType": "bakery_counter",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Lunch in a hurry.",
+  "rarity": "common",
+  "tags": [
+   "lunch"
+  ]
+ },
+ {
+  "id": "rice_ball",
+  "name": "Rice Ball",
+  "categoryId": "mm_food",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_rice_ball.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_rice_ball.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 5,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2001021551",
+  "shelfType": "bakery_counter",
+  "isPerishable": true,
+  "isStackable": false,
+  "productDescription": "Lunch in a hurry.",
+  "rarity": "common",
+  "tags": [
+   "lunch"
+  ]
+ },
+ {
+  "id": "batteries",
+  "name": "Batteries",
+  "categoryId": "mm_essentials",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_batteries.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_batteries.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 3,
+  "stockCapacity": 10,
+  "weight": 150,
+  "barcode": "2001029470",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Just what you forgot.",
+  "rarity": "common",
+  "tags": [
+   "home"
+  ]
+ },
+ {
+  "id": "umbrella",
+  "name": "Umbrella",
+  "categoryId": "mm_essentials",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_umbrella.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_umbrella.webp",
+  "basePrice": 6,
+  "unlockedAtLevel": 3,
+  "stockCapacity": 10,
+  "weight": 150,
+  "barcode": "2001037389",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Just what you forgot.",
+  "rarity": "common",
+  "tags": [
+   "rain"
+  ]
+ },
+ {
+  "id": "torch",
+  "name": "Torch",
+  "categoryId": "mm_essentials",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_torch.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_torch.webp",
+  "basePrice": 5,
+  "unlockedAtLevel": 4,
+  "stockCapacity": 10,
+  "weight": 150,
+  "barcode": "2001045308",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Just what you forgot.",
+  "rarity": "common",
+  "tags": [
+   "home"
+  ]
+ },
+ {
+  "id": "keyring",
+  "name": "Heart Keyring",
+  "categoryId": "mm_essentials",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_keyring.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_keyring.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 4,
+  "stockCapacity": 10,
+  "weight": 150,
+  "barcode": "2001053227",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Just what you forgot.",
+  "rarity": "common",
+  "tags": [
+   "gift"
+  ]
+ },
+ {
+  "id": "plasters",
+  "name": "Sticking Plasters",
+  "categoryId": "mm_essentials",
+  "storeType": "mini_mart",
+  "imageAsset": "assets/art/products/mini_mart/product_mini_mart_plasters.webp",
+  "iconAsset": "assets/art/products/mini_mart/product_mini_mart_plasters.webp",
+  "basePrice": 2,
+  "unlockedAtLevel": 5,
+  "stockCapacity": 10,
+  "weight": 150,
+  "barcode": "2001061146",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Just what you forgot.",
+  "rarity": "common",
+  "tags": [
+   "clean"
+  ]
+ }
+]

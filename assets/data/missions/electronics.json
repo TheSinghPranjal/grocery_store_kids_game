@@ -1,0 +1,416 @@
+[
+ {
+  "id": "electronics_01",
+  "title": "Open the Gadget Shop",
+  "description": "Beep boop! Welcome in.",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 1,
+  "requiredLevel": 12,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "electronics",
+    "customer": "adult_man",
+    "items": [
+     {
+      "product": "headphones",
+      "qty": 1
+     }
+    ],
+    "payment": "tap"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "electronics_02",
+  "title": "Press the Button",
+  "description": "Switch on each gadget on the table.",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 2,
+  "requiredLevel": 12,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "demo",
+    "store": "electronics",
+    "items": [
+     {
+      "product": "radio",
+      "qty": 1
+     },
+     {
+      "product": "digital_clock",
+      "qty": 1
+     },
+     {
+      "product": "toaster",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "electronics_03",
+  "title": "Pack an Electronics Order",
+  "description": "Soft padding keeps gadgets safe.",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 3,
+  "requiredLevel": 12,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "pack",
+    "store": "electronics",
+    "theme": "fragile",
+    "items": [
+     {
+      "product": "camera",
+      "qty": 1
+     },
+     {
+      "product": "batteries",
+      "qty": 2
+     }
+    ],
+    "container": "padded_box",
+    "bow": "blue",
+    "label": "star",
+    "customer": "adult_woman"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "electronics_04",
+  "title": "Plug and Place",
+  "description": "Sound, screens and small helpers.",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 4,
+  "requiredLevel": 12,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "arrange",
+    "store": "electronics",
+    "items": [
+     {
+      "product": "speaker",
+      "qty": 1
+     },
+     {
+      "product": "keyboard",
+      "qty": 1
+     },
+     {
+      "product": "camera",
+      "qty": 1
+     },
+     {
+      "product": "blender",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "electronics_05",
+  "title": "Desk Upgrade",
+  "description": "For a very busy desk.",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 5,
+  "requiredLevel": 12,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "electronics",
+    "customer": "fashion",
+    "items": [
+     {
+      "product": "keyboard",
+      "qty": 1
+     },
+     {
+      "product": "computer_mouse",
+      "qty": 1
+     },
+     {
+      "product": "smart_watch",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 1,
+   "two": 3
+  },
+  "reward": {
+   "coins": 59,
+   "xp": 50
+  }
+ },
+ {
+  "id": "electronics_06",
+  "title": "Gadget Delivery",
+  "description": "Open gently, please.",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 6,
+  "requiredLevel": 13,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "delivery",
+    "store": "electronics",
+    "items": [
+     {
+      "product": "desk_fan",
+      "qty": 2
+     },
+     {
+      "product": "learning_tablet",
+      "qty": 2
+     },
+     {
+      "product": "microphone",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "type": "restock",
+    "store": "electronics",
+    "items": [
+     {
+      "product": "microphone",
+      "qty": 2
+     },
+     {
+      "product": "desk_fan",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 71,
+   "xp": 50
+  }
+ },
+ {
+  "id": "electronics_07",
+  "title": "Karaoke Night",
+  "description": "One, two, three, sing!",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 7,
+  "requiredLevel": 13,
+  "difficulty": 1,
+  "steps": [
+   {
+    "type": "demo",
+    "store": "electronics",
+    "items": [
+     {
+      "product": "microphone",
+      "qty": 1
+     },
+     {
+      "product": "speaker",
+      "qty": 1
+     },
+     {
+      "product": "game_console",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "type": "serve",
+    "store": "electronics",
+    "customer": "parent",
+    "items": [
+     {
+      "product": "microphone",
+      "qty": 1
+     },
+     {
+      "product": "speaker",
+      "qty": 1
+     }
+    ],
+    "payment": "cash"
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 2,
+   "two": 6
+  },
+  "reward": {
+   "coins": 71,
+   "xp": 50
+  }
+ },
+ {
+  "id": "electronics_08",
+  "title": "Stargazers",
+  "description": "Look up! Pack the telescope.",
+  "store": "electronics",
+  "group": "electronics",
+  "order": 8,
+  "requiredLevel": 14,
+  "difficulty": 2,
+  "steps": [
+   {
+    "type": "serve",
+    "store": "electronics",
+    "customer": "elder_man",
+    "items": [
+     {
+      "product": "telescope",
+      "qty": 1
+     },
+     {
+      "product": "torch",
+      "qty": 1
+     }
+    ],
+    "payment": "card"
+   },
+   {
+    "type": "pack",
+    "store": "electronics",
+    "theme": "fragile",
+    "items": [
+     {
+      "product": "telescope",
+      "qty": 1
+     },
+     {
+      "product": "camera",
+      "qty": 1
+     }
+    ],
+    "container": "padded_box",
+    "bow": "purple",
+    "label": "heart",
+    "customer": "family_dad"
+   },
+   {
+    "type": "demo",
+    "store": "electronics",
+    "items": [
+     {
+      "product": "laptop",
+      "qty": 1
+     },
+     {
+      "product": "robot_vacuum",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "tutorial": null,
+  "optional": {
+   "kind": "no_hints",
+   "text": "Finish without using a hint",
+   "coins": 10
+  },
+  "stars": {
+   "three": 3,
+   "two": 9
+  },
+  "reward": {
+   "coins": 83,
+   "xp": 50
+  }
+ }
+]

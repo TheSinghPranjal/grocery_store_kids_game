@@ -1,0 +1,403 @@
+[
+ {
+  "id": "dog_food",
+  "name": "Dog Food",
+  "categoryId": "pt_food",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_food.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_food.webp",
+  "basePrice": 7,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 8,
+  "weight": 800,
+  "barcode": "2001932236",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Yum, say the pets.",
+  "rarity": "common",
+  "tags": [
+   "dog"
+  ]
+ },
+ {
+  "id": "cat_food",
+  "name": "Cat Food",
+  "categoryId": "pt_food",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_cat_food.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_cat_food.webp",
+  "basePrice": 6,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 8,
+  "weight": 800,
+  "barcode": "2001940155",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Yum, say the pets.",
+  "rarity": "common",
+  "tags": [
+   "cat"
+  ]
+ },
+ {
+  "id": "fish_flakes",
+  "name": "Fish Flakes",
+  "categoryId": "pt_food",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_fish_flakes.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_fish_flakes.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 8,
+  "weight": 800,
+  "barcode": "2001948074",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Yum, say the pets.",
+  "rarity": "common",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "id": "bird_seed",
+  "name": "Bird Seed",
+  "categoryId": "pt_food",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_bird_seed.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_bird_seed.webp",
+  "basePrice": 4,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 8,
+  "weight": 800,
+  "barcode": "2001955993",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Yum, say the pets.",
+  "rarity": "common",
+  "tags": [
+   "bird"
+  ]
+ },
+ {
+  "id": "dog_biscuits",
+  "name": "Dog Biscuits",
+  "categoryId": "pt_food",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_biscuits.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_biscuits.webp",
+  "basePrice": 4,
+  "unlockedAtLevel": 10,
+  "stockCapacity": 8,
+  "weight": 800,
+  "barcode": "2001963912",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Yum, say the pets.",
+  "rarity": "common",
+  "tags": [
+   "dog"
+  ]
+ },
+ {
+  "id": "dog_bowl",
+  "name": "Dog Bowl",
+  "categoryId": "pt_bowls",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_bowl.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_bowl.webp",
+  "basePrice": 5,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 300,
+  "barcode": "2001971831",
+  "shelfType": "homeware_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Dinner is served.",
+  "rarity": "common",
+  "tags": [
+   "dog"
+  ]
+ },
+ {
+  "id": "cat_bowl",
+  "name": "Cat Bowl",
+  "categoryId": "pt_bowls",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_cat_bowl.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_cat_bowl.webp",
+  "basePrice": 5,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 300,
+  "barcode": "2001979750",
+  "shelfType": "homeware_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Dinner is served.",
+  "rarity": "common",
+  "tags": [
+   "cat"
+  ]
+ },
+ {
+  "id": "rope_toy",
+  "name": "Rope Toy",
+  "categoryId": "pt_toys",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_rope_toy.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_rope_toy.webp",
+  "basePrice": 4,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 120,
+  "barcode": "2001987669",
+  "shelfType": "toy_shelf",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Wag, pounce, play.",
+  "rarity": "common",
+  "tags": [
+   "dog"
+  ]
+ },
+ {
+  "id": "mouse_toy",
+  "name": "Toy Mouse",
+  "categoryId": "pt_toys",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_mouse_toy.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_mouse_toy.webp",
+  "basePrice": 3,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 120,
+  "barcode": "2001995588",
+  "shelfType": "toy_shelf",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Wag, pounce, play.",
+  "rarity": "common",
+  "tags": [
+   "cat"
+  ]
+ },
+ {
+  "id": "hamster_wheel",
+  "name": "Hamster Wheel",
+  "categoryId": "pt_toys",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_hamster_wheel.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_hamster_wheel.webp",
+  "basePrice": 8,
+  "unlockedAtLevel": 10,
+  "stockCapacity": 10,
+  "weight": 120,
+  "barcode": "2002003507",
+  "shelfType": "toy_shelf",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Wag, pounce, play.",
+  "rarity": "common",
+  "tags": [
+   "hamster"
+  ]
+ },
+ {
+  "id": "dog_collar",
+  "name": "Dog Collar",
+  "categoryId": "pt_walk",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_collar.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_collar.webp",
+  "basePrice": 6,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 100,
+  "barcode": "2002011426",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Walk time!",
+  "rarity": "common",
+  "tags": [
+   "dog"
+  ]
+ },
+ {
+  "id": "cat_collar",
+  "name": "Bell Collar",
+  "categoryId": "pt_walk",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_cat_collar.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_cat_collar.webp",
+  "basePrice": 5,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 100,
+  "barcode": "2002019345",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Walk time!",
+  "rarity": "common",
+  "tags": [
+   "cat"
+  ]
+ },
+ {
+  "id": "dog_lead",
+  "name": "Dog Lead",
+  "categoryId": "pt_walk",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_lead.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_dog_lead.webp",
+  "basePrice": 7,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 100,
+  "barcode": "2002027264",
+  "shelfType": "gift_display",
+  "isPerishable": false,
+  "isStackable": false,
+  "productDescription": "Walk time!",
+  "rarity": "common",
+  "tags": [
+   "dog"
+  ]
+ },
+ {
+  "id": "pet_brush",
+  "name": "Pet Brush",
+  "categoryId": "pt_care",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_brush.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_brush.webp",
+  "basePrice": 5,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2002035183",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Fluffy and fresh.",
+  "rarity": "common",
+  "tags": [
+   "dog",
+   "cat"
+  ]
+ },
+ {
+  "id": "pet_shampoo",
+  "name": "Pet Shampoo",
+  "categoryId": "pt_care",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_shampoo.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_shampoo.webp",
+  "basePrice": 6,
+  "unlockedAtLevel": 10,
+  "stockCapacity": 10,
+  "weight": 250,
+  "barcode": "2002043102",
+  "shelfType": "grocery_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "Fluffy and fresh.",
+  "rarity": "common",
+  "tags": [
+   "dog"
+  ]
+ },
+ {
+  "id": "pet_bed",
+  "name": "Pet Bed",
+  "categoryId": "pt_home",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_bed.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_bed.webp",
+  "basePrice": 12,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 8,
+  "weight": 1500,
+  "barcode": "2002051021",
+  "shelfType": "homeware_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "A cosy place to nap.",
+  "rarity": "special",
+  "tags": [
+   "dog",
+   "cat"
+  ]
+ },
+ {
+  "id": "pet_carrier",
+  "name": "Pet Carrier",
+  "categoryId": "pt_home",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_carrier.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_pet_carrier.webp",
+  "basePrice": 15,
+  "unlockedAtLevel": 10,
+  "stockCapacity": 8,
+  "weight": 1500,
+  "barcode": "2002058940",
+  "shelfType": "homeware_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "A cosy place to nap.",
+  "rarity": "special",
+  "tags": [
+   "cat"
+  ]
+ },
+ {
+  "id": "fish_bowl",
+  "name": "Fish Bowl",
+  "categoryId": "pt_home",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_fish_bowl.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_fish_bowl.webp",
+  "basePrice": 12,
+  "unlockedAtLevel": 9,
+  "stockCapacity": 8,
+  "weight": 1500,
+  "barcode": "2002066859",
+  "shelfType": "homeware_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "A cosy place to nap.",
+  "rarity": "special",
+  "tags": [
+   "fish"
+  ]
+ },
+ {
+  "id": "bird_house",
+  "name": "Bird House",
+  "categoryId": "pt_home",
+  "storeType": "pet_store",
+  "imageAsset": "assets/art/products/pet_supplies/product_pet_supplies_bird_house.webp",
+  "iconAsset": "assets/art/products/pet_supplies/product_pet_supplies_bird_house.webp",
+  "basePrice": 11,
+  "unlockedAtLevel": 10,
+  "stockCapacity": 8,
+  "weight": 1500,
+  "barcode": "2002074778",
+  "shelfType": "homeware_shelf",
+  "isPerishable": false,
+  "isStackable": true,
+  "productDescription": "A cosy place to nap.",
+  "rarity": "special",
+  "tags": [
+   "bird"
+  ]
+ }
+]
